@@ -1,0 +1,12 @@
+{
+  "name": "gconsultant-blueprint-scripts",
+  "private": true,
+  "description": "Generator dokumen Blueprint Strategis GConsultant (docx-js + matplotlib)",
+  "scripts": {
+    "generate": "bun run generate_blueprint.js"
+  },
+  "dependencies": {
+    "docx": "^9.16.2",
+    "image-size": "^2.3.0"
+  }
+}

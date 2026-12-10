@@ -63,3 +63,6 @@ server.log
 # robots.txt kini route dinamis src/app/robots.ts (konflik next build jika statis ada)
 /public/robots.txt
 /upload/
+
+# SQLite lokal Prisma (tidak untuk GitHub)
+prisma/dev.db
