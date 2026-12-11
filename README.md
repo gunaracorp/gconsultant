@@ -649,6 +649,7 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 
 | Status | Item | Rujukan |
 |:---:|---|---|
+| 🟢 **Baru** | **Roadmap 99** resmi: 9 fase × 11 langkah berbasis bukti — posisi audit: Fase 8→9 (63 ✅ / 10 🔄 / 26 ⬜ dari 99) | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
 | 🔴 **Mendesak** | Redeploy v3.4.0 ke produksi `www.gconsultant.web.id` (produksi masih build lama — canonical menunjuk domain mati `gunaraconsultant.com` = risiko deindexing) | `worklog.md` Task 27 |
 | 🔴 **Mendesak** | Set `FRAME_POLICY=sameorigin` + submit sitemap ke Google Search Console | `worklog.md` Task 27 |
 | 🟡 Menyala-otomatis | Live Telemetry badge aktif penuh begitu `/api/status` hadir di produksi | bagian [telemetry](#telemetry) |
