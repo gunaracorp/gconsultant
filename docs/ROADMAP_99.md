@@ -14,14 +14,15 @@
 | 🔄 | Berjalan / parsial | Bukti ada sebagian; sisa pekerjaan disebut eksplisit |
 | ⬜ | Menunggu / rencana | Kebutuhan tercatat di blueprint, worklog, atau arahan pemilik — belum ada bukti eksekusi |
 
-Sumber bukti: `worklog.md` (Task 24–40) · `CHANGELOG.md` · commit git · `docs/blueprint/` · `src/data/umea.ts`.
+Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `docs/blueprint/` · `src/data/umea.ts`.
 
 ## Posisi Audit (11 Desember 2026)
 
-- **63 ✅ tuntas · 10 🔄 berjalan · 26 ⬜ menunggu** (dari 99).
-- **Kita berada di FASE 8** (Metodologi & Kekayaan Intelektual — 9/11 tuntas, tersisa #87 HKI dan #88 whitepaper),
-  dengan pintu **Fase 9 (Skala Dunia & Warisan)** sudah terbuka (#97 arsip warisan berjalan alami lewat worklog).
-- Langkah berikutnya yang paling bernilai: **#87 → #88 → lalu Fase 9 mulai dari #90**.
+- **63 ✅ tuntas · 12 🔄 berjalan · 24 ⬜ menunggu** (dari 99).
+- **FASE 8 TERTUTUP penuh** (Metodologi & Kekayaan Intelektual — 9 ✅ + 2 🔄: kit HKI `docs/hki/` dan draf
+  whitepaper `docs/WHITEPAPER_UMEA.md` siap; ✅ formal menunggu bukti pengajuan DJKI dan publikasi).
+- **Kita kini di FASE 9 (Skala Dunia & Warisan)** — langkah aktif pertama: **#89** UMI™ internal dan
+  **#90** Laporan Indeks UMI™ Nasional (#97 arsip warisan berjalan alami lewat worklog).
 - Peringatan warisan (masih relevan, dibawa dari README "Arah Pengembangan"): **#08 redeploy produksi** dan
   **#32 Search Console** adalah dua langkah 🔴 infrastruktur yang bergantung akses pemilik — selama belum tuntas,
   seluruh SEO 1.680 URL bekerja di sandbox, belum di mata Google.
@@ -151,8 +152,8 @@ Sumber bukti: `worklog.md` (Task 24–40) · `CHANGELOG.md` · commit git · `do
 | 84 | Halaman publik /metodologi + JSON-LD | ✅ | T30 |
 | 85 | `docs/UMEA_METHODOLOGY.md` (dari sumber kebenaran) | ✅ | 2ddff9a |
 | 86 | Blueprint Strategis 2026–2029 (22 halaman) | ✅ | 2ddff9a |
-| 87 | Pendaftaran HKI/merek UMEA™ formal | ⬜ | umea.ts header (trade secret) |
-| 88 | Whitepaper UMEA™ (publikasi akademik) | ⬜ | blueprint Gerbang 2 |
+| 87 | Pendaftaran HKI/merek UMEA™ formal | 🔄 | kit `docs/hki/PERMOHONAN_MEREK_UMEA.md` (T41) — pengajuan menunggu pemilik |
+| 88 | Whitepaper UMEA™ (publikasi akademik) | 🔄 | draf `docs/WHITEPAPER_UMEA.md` v0.1 (T41) — publikasi menunggu review |
 
 ## Fase 9 — Skala Dunia & Warisan
 
@@ -178,14 +179,14 @@ Sumber bukti: `worklog.md` (Task 24–40) · `CHANGELOG.md` · commit git · `do
 2. **#32** Verifikasi + submit sitemap 1.680 URL ke Search Console — segera setelah #08.
 3. **#40** Aktifkan DNS mailbox (MX/SPF/DKIM) via Vercel + cPanel — resep sudah disiapkan (T35).
 4. **#53** Tetapkan harga master ISO 9001:2026 (kini placeholder 6 jt).
-5. **#87** Proses pendaftaran HKI/merek UMEA™ (Dewan siap menyusun dokumen permohonan).
+5. **#87** Pengajuan formal DJKI: kit sudah siap (`docs/hki/PERMOHONAN_MEREK_UMEA.md`) — clearance PDKI dulu, lalu ajukan.
 
 **Bisa langsung dikerjakan Dewan tanpa menunggu:**
 
-1. **#22** Bangun mesin grafik regulasi (katalog 502 × wilayah 514 dalam satu query).
-2. **#72** Jadwalkan `seo-audit.py` sebagai pipeline otomatis pra-rilis.
-3. **#73** Hidupkan AI Copilot konsultasi (SDK z-ai sudah di dependensi).
-4. **#61** Kalender editorial blog 12 artikel (pilar vertikal IATA + transisi ISO).
+1. **#90** Draf Laporan Indeks UMI™ Nasional (metodologi & struktur publikasi tahunan).
+2. **#89** Self-assessment UMI™ internal GConsultant (12 soal → skor → rencana tindakan).
+3. **#22** Bangun mesin grafik regulasi (katalog 502 × wilayah 514 dalam satu query).
+4. **#73** Hidupkan AI Copilot konsultasi (SDK z-ai sudah di dependensi).
 5. **#55** Portal klien MVP (status progres berkas per klien).
 
 ## Aturan Mutasi Roadmap
