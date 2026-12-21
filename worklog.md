@@ -11,7 +11,11 @@ Work Log:
 - UI: komponen /metodologi direkonstruksi 8 seksi (hukum+turunan · level 3 lensa · tabel 21 fungsi · diagnosis per 7 grup · tier+pembeda · mesin 6 tahap · band terperinci · prinsip Z + CTA terang tersendiri); i18n +30 kunci simetris ID/EN.
 - SEO: FAQ JSON-LD 4→7 (mesin, pemicu naik, gejala keropok) · +8 keyword · dateModified 2026-12-21.
 - RILIS: v4.2.0 sinkron 4 titik (package.json, version.ts, CHANGELOG [4.2.0], worklog ini) + README (riwayat + arah T47) + docs/UMEA_METHODOLOGY.md (tabel +236 sel).
-- VERIFIKASI: bun run build PASS · lint bersih · seo-audit + roadmap_check + readme-validate (lihat output commit).
+- VERIFIKASI: bun run build PASS · lint bersih · seo-audit 101/101 HIGH=0 · roadmap_check OK · readme-validate PASS.
+- FOLLOW-UP T47 (CI): run pertama b8674a7 GAGAL di build — Turbopack tak bisa resolve modul font internal next/font/google
+  (Cormorant Garamond + Inter) = flake jaringan build-time ke Google Fonts; rerun HIJAU tanpa perubahan kode.
+  PELAJARAN OPERASIONAL: deploy produksi (Vercel/Turbopack) berisiko flake yang sama secara acak. Solusi permanen bila
+  berulang: self-host font (public/fonts + next/font/local) — hilangkan ketergantungan jaringan build-time.
 
 Stage Summary:
 - Fase 8 menguat: halaman metodologi kini doktrin lengkap terbuka untuk publik tanpa membocorkan trade secret — Roadmap tetap 68 ✅ / 11 🔄 / 20 ⬜ (#84 makin dalam).
