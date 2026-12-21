@@ -17,6 +17,12 @@ Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 - **Roadmap #90 🔄**: draf metodologi & struktur Laporan Indeks UMI™ Nasional — `docs/LAPORAN_UMI_NASIONAL.md` v1.0 (instrumen terkunci, panel sukarela, gerbang publikasi n≥200, tanpa data karangan).
 - Posisi Roadmap 99: **64 ✅ / 13 🔄 / 22 ⬜**; README + badge disinkronkan.
 
+### Roadmap T46 (2026-12-21, tanpa version bump)
+
+- **#08 ✅ / #11 ✅**: produksi terbukti berjalan build terbaru — probe `GET /api/status` → v4.1.0 (uptime 2026-12-21), telemetry hidup penuh.
+- **#09 ✅ / #32 ✅**: Google Search Console aktif — pemilik memverifikasi properti + submit sitemap.xml (4.008 URL, 807 KB, HTTP 200, dinyatakan `Sitemap:` di robots.txt).
+- Posisi Roadmap 99: **68 ✅ / 11 🔄 / 20 ⬜** — dua langkah 🔴 warisan README (#08, #32) resmi tertutup.
+
 ### Changed
 - **README rebuild internasional (52,7 KB, 891 baris)**: banner + typing SVG animasi, 11 diagram Mermaid (tambah GEO flowchart), 44 heading, badge telemetri hidup, katalog collapsible 2.880, seksi AI/GEO baru, struktur proyek, kontribusi, snake animation + workflow
 - **hreflang `x-default`** ditambahkan di seluruh tipe halaman (`pageMetadata` + `catalogMetadata` + `k2026Metadata`) — sinyal internasional lengkap untuk Google & mesin AI.

@@ -16,9 +16,10 @@
 
 Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `docs/blueprint/` · `src/data/umea.ts`.
 
-## Posisi Audit (11 Desember 2026 · diperbarui 21 Desember 2026 — T45)
+## Posisi Audit (11 Desember 2026 · diperbarui 21 Desember 2026 — T45/T46)
 
-- **64 ✅ tuntas · 13 🔄 berjalan · 22 ⬜ menunggu** (dari 99) — sebelumnya 63/12/24 (audit 11 Desember 2026).
+- **68 ✅ tuntas · 11 🔄 berjalan · 20 ⬜ menunggu** (dari 99) — sebelumnya 63/12/24 (11 Des), 64/13/22 (T45).
+- **Pembaruan T46 (21 Des 2026)** — *empat langkah warisan tertutup dalam satu hari:* probe produksi membuktikan situs live **v4.1.0** (canonical www benar, robots.txt + Sitemap: benar, sitemap.xml 200 = **4.008 URL**, /api/status ok → #08 & #11 ✅) dan pemilik **memverifikasi properti GSC + submit sitemap.xml** (→ #09 & #32 ✅). SEO 4.008 URL kini benar-benar di mata Google.
 - **Pembaruan T45 (21 Des 2026)** — #72 tuntas (CI `.github/workflows/seo-audit.yml`), #89 & #90 masuk 🔄 (self-assessment UMI internal 76 Scalable + draf Laporan Indeks UMI™ Nasional v1.0).
 - **FASE 8 TERTUTUP penuh** (Metodologi & Kekayaan Intelektual — 9 ✅ + 2 🔄: kit HKI `docs/hki/` dan draf
   whitepaper `docs/WHITEPAPER_UMEA.md` siap; ✅ formal menunggu bukti pengajuan DJKI dan publikasi).
@@ -39,10 +40,10 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 | 05 | Persistensi server dev (pola subshell-orphan) | ✅ | T25-b |
 | 06 | Audit keamanan pra-publikasi (scan token, buang file internal) | ✅ | T29 |
 | 07 | Sejarah git profesional (orphan branch + backup legacy) | ✅ | T29 |
-| 08 | Redeploy build terbaru ke www.gconsultant.web.id | 🔄 | README Arah; T27 |
-| 09 | Verifikasi + submit sitemap ke Google Search Console | ⬜ | T27 aksi deploy |
+| 08 | Redeploy build terbaru ke www.gconsultant.web.id | ✅ | T46 — probe 21 Des 2026: `GET /api/status` → `{version: 4.1.0, uptimeSince: 2026-12-21}` = produksi berjalan kode terbaru |
+| 09 | Verifikasi + submit sitemap ke Google Search Console | ✅ | T46 — aksi pemilik: properti GSC diverifikasi + sitemap.xml disubmit (21 Des 2026); sitemap live 4.008 URL |
 | 10 | Aktifkan GA4 + Clarity produksi (env GA/CLARITY) | ⬜ | T24 catatan deploy |
-| 11 | Live Telemetry badge menyala penuh di produksi | 🔄 | T28 (menunggu redeploy) |
+| 11 | Live Telemetry badge menyala penuh di produksi | ✅ | T46 — probe: `/api/status` 200 `{status: ok, service: gconsultant, version: 4.1.0}` → badge telemetry terhidup penuh |
 
 ## Fase 2 — Katalog & Infrastruktur Data
 
@@ -73,7 +74,7 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 | 29 | Validator README permanen sebagai gate rilis | ✅ | T30 |
 | 30 | Programmatic SEO 1.104 halaman kota/provinsi | ✅ | T38 · v3.12.0 |
 | 31 | Sitemap 1.680 URL valid | ✅ | T38 |
-| 32 | Search Console produksi (verifikasi + submit) | ⬜ | T27 aksi deploy |
+| 32 | Search Console produksi (verifikasi + submit) | ✅ | T46 — aksi pemilik: sitemap.xml disubmit di GSC (21 Des 2026); robots.txt live memuat `Sitemap: https://www.gconsultant.web.id/sitemap.xml`; lanjutan alami: pantau laporan Pages |
 | 33 | Otoritas eksternal: backlink, direktori, media | ⬜ | blueprint Gerbang 4 |
 
 ## Fase 4 — Identitas, Domain & Kanal Resmi
@@ -176,11 +177,11 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 
 **Bergantung akses pemilik (urutan mendesak):**
 
-1. **#08** Redeploy build terbaru ke produksi — seluruh SEO bekerja di sandbox sampai ini tuntas (🔴 README).
-2. **#32** Verifikasi + submit sitemap 1.680 URL ke Search Console — segera setelah #08.
-3. **#40** Aktifkan DNS mailbox (MX/SPF/DKIM) via Vercel + cPanel — resep sudah disiapkan (T35).
-4. **#53** Tetapkan harga master ISO 9001:2026 (kini placeholder 6 jt).
-5. **#87** Pengajuan formal DJKI: kit sudah siap (`docs/hki/PERMOHONAN_MEREK_UMEA.md`) — clearance PDKI dulu, lalu ajukan.
+1. **#40** Aktifkan DNS mailbox (MX/SPF/DKIM) via Vercel + cPanel — resep sudah disiapkan (T35).
+2. **#53** Tetapkan harga master ISO 9001:2026 (kini placeholder 6 jt).
+3. **#87** Pengajuan formal DJKI: kit sudah siap (`docs/hki/PERMOHONAN_MEREK_UMEA.md`) — clearance PDKI dulu, lalu ajukan.
+4. **#10** Set env GA4/Clarity di Vercel (ada slotnya) lalu redeploy — menutup #10 dan menaikkan UMI internal q11 (rencana T5 `docs/UMI_INTERNAL_2026.md`).
+5. **#62** Studi kasus & testimoni klien nyata (butuh izin/arkas pemilik — klaim tanpa bukti dilarang).
 
 **Bisa langsung dikerjakan Dewan tanpa menunggu:** *(#89 & #90 sudah dieksekusi T45 — kini 🔄;
 lanjutan masing-masing ada di dokumen rujukannya)*

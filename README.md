@@ -19,7 +19,7 @@
 [![Sitemap](https://img.shields.io/badge/sitemap-4.008_URL_indexable-d4af37)](https://www.gconsultant.web.id/sitemap.xml)
 [![Audit SEO](https://img.shields.io/badge/audit_SEO-101%2F101_perfect-16345f)](#dashboard)
 [![GEO AI-Ready](https://img.shields.io/badge/GEO-35_crawler_AI_diizinkan-0a1b3d)](#geo)
-[![Roadmap](https://img.shields.io/badge/roadmap_99-64%E2%9C%85_13%F0%9F%94%84_22%E2%AC%9C-16345f)](#arah)
+[![Roadmap](https://img.shields.io/badge/roadmap_99-68%E2%9C%85_11%F0%9F%94%84_20%E2%AC%9C-16345f)](#arah)
 
 [![Profile Views](https://visitcount.itsvg.in/api?id=gunaracorp&label=Kunjungan%20README&color=d4af37&icon=eye&pretty=true)](https://visitcount.itsvg.in)
 
@@ -79,7 +79,7 @@ The official **GConsultant** website — rooted in the **Mic Kinsey consulting p
 | **35** | Crawler diizinkan eksplisit di robots.txt (12 mesin pencari + 23 AI) | [`/robots.txt`](https://www.gconsultant.web.id/robots.txt) · `src/app/robots.ts` |
 | **957 KB** | llms-full.txt — katalog mesin-ramah 2.880 layanan (standar llmstxt.org) | [`/llms-full.txt`](https://www.gconsultant.web.id/llms-full.txt) |
 | **21 / 9 / 8** | Kanal resmi pemerintah / artikel blog bilingual / FAQ | [`/kanal-pemerintah`](https://www.gconsultant.web.id/kanal-pemerintah) · [`/blog`](https://www.gconsultant.web.id/blog) · [`/faq`](https://www.gconsultant.web.id/faq) |
-| **64 / 13 / 22** | Roadmap 99: tuntas / berjalan / menunggu (T45) | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
+| **68 / 11 / 20** | Roadmap 99: tuntas / berjalan / menunggu (T46 — produksi live v4.1.0 + GSC aktif) | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
 | **0** | Form yang wajib diisi sebelum bicara ke manusia | coba sendiri → [WA](https://wa.me/6281316516524?text=Halo%20GConsultant%2C%20saya%20ingin%20konsultasi%20gratis.) |
 
 ---
@@ -745,8 +745,9 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 | 🟢 **Selesai v4.1.0** | **GEO Full Power**: llms.txt + llms-full.txt (2.880 layanan) · robots allowlist 35 crawler · IndexNow · X-Robots-Tag · hreflang x-default | [`CHANGELOG.md`](CHANGELOG.md) |
 | 🟢 **Selesai v4.0.0** | Katalog 2.337 layanan → 2.335 halaman baru (511 inti + 1.824 wilayah) · sitemap 4.008 | `worklog.md` Task 40–42 |
 | 🟢 **T45** | Roadmap #72 ✅ (CI audit) + #89 🔄 (UMI internal 76 Scalable + rencana T1–T5) + #90 🔄 (draf Laporan UMI Nasional v1.0) | `docs/UMI_INTERNAL_2026.md` · `docs/LAPORAN_UMI_NASIONAL.md` |
-| 🟡 **Berjalan** | Roadmap 99: Fase 9 *Skala Dunia & Warisan* — 64 ✅ / 13 🔄 / 22 ⬜ | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
-| 🟡 **Setelah deploy** | Submit sitemap ke Google Search Console + jalankan `indexnow-submit.sh` sekali | bagian [GEO](#geo) |
+| 🟢 **T46** | Produksi live v4.1.0 terverifikasi probe + GSC aktif (pemilik submit sitemap 4.008 URL) → #08/#09/#11/#32 ✅ | `worklog.md` T46 |
+| 🟡 **Berjalan** | Roadmap 99: Fase 9 *Skala Dunia & Warisan* — 68 ✅ / 11 🔄 / 20 ⬜ | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
+| 🟢 **Selesai T46** | GSC: properti diverifikasi + sitemap 4.008 URL disubmit pemilik (21 Des) · produksi v4.1.0 live · `indexnow-submit.sh` sekali opsional | bagian [GEO](#geo) |
 | 🟢 Berjalan | Live Telemetry badge menyala otomatis mengikuti versi produksi | bagian [telemetry](#telemetry) |
 | 🟢 Berjalan | Katalog, SEO audit, dan README tumbuh mengikuti rilis — sinkron 4 titik (package.json, version.ts, CHANGELOG, worklog) | [`CHANGELOG.md`](CHANGELOG.md) |
 

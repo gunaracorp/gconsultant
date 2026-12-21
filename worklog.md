@@ -1,5 +1,20 @@
 
 ---
+Task ID: 46 (roadmap-t46-gsc-produksi-live)
+Agent: Z.ai — Master Polymath Council Mode
+Task: Pemilik lapor "add sitemap.xml di GSC" → verifikasi produksi + tutup langkah warisan #08/#09/#11/#32.
+
+Work Log:
+- PROBE PRODUKSI (bukti, 21 Des 2026): www.gconsultant.web.id → 200 · canonical homepage `https://www.gconsultant.web.id` · meta robots `index, follow` ·
+  robots.txt benar (Allow all, Disallow /api/, baris `Sitemap: …/sitemap.xml`) · sitemap.xml 200 = **4.008 <loc>** (807 KB) ·
+  `GET /api/status` → `{status: ok, service: gconsultant, version: 4.1.0, uptimeSince: 2026-12-21}` (rilis GEO hari itu).
+- ARTI: #08 redeploy faktual selesai (produksi = kode terbaru), #11 telemetry hidup, #09/#32 GSC selesai lewat aksi pemilik (verifikasi + submit sitemap).
+- MUTASI: #08 🔄→✅ · #11 🔄→✅ · #09 ⬜→✅ · #32 ⬜→✅ → posisi **68 ✅ / 11 🔄 / 20 ⬜**; Peringatan warisan #08/#32 ditutup; Lima Langkah pemilik di-refresh (#40 #53 #87 #10 #62); README badge+tabel+arah sinkron.
+- CATATAN PEMANTAUAN (bukan tugas baru): pastikan properti GSC host = www.gconsultant.web.id; tunggu status sitemap "Success"; laporan Pages "Discovered – currently not indexed" itu normal utk situs programatik besar; URL Inspection utk 3–5 URL kunci.
+
+Stage Summary:
+- Entri SEO paling penting sejak v3.12: mesin 4.008 URL resmi beroperasi di depan Google — Roadmap 99 kini 68 ✅ / 11 🔄 / 20 ⬜.
+---
 Task ID: 45 (roadmap-fase-9-umi-nasional)
 Agent: Z.ai — Master Polymath Council Mode
 Task: Lanjutkan Fase 9 Roadmap 99 — #89 UMI internal, #90 Laporan Indeks UMI Nasional, #72 audit CI.
