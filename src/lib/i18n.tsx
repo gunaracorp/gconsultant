@@ -512,6 +512,31 @@ const UI_ID = {
   metoCtaBtn: "Mulai Asesmen Gratis",
   metoDisclaimer:
     "UMEA™, Hukum Minimum Usaha™, UMEA Master Matrix™, dan UMEA Maturity Index™ adalah metodologi milik GConsultant — dilindungi sebagai merek, hak cipta, dan rahasia dagang. Pemakaian tanpa izin tertulis akan ditindak hukum.",
+  metoEngineKicker: "Mesin UMI™ — 6 Tahap",
+  metoEngineTitle: "Dari 12 Jawaban Menjadi Satu Rencana",
+  metoEngineSub:
+    "Alur penuh mesin penilaian: transparan sejak jawaban pertama sampai rencana tindakan — kecuali nilai bobot, yang tetap terkunci sebagai rahasia dagang.",
+  metoPrinKicker: "3 Prinsip Abadi",
+  metoPrinTitle: "Arsitektur yang Menjamin Warisan",
+  metoPrinSub:
+    "Z-1, Z-2, Z-3 — prinsip rekayasa yang membuat metodologi ini dapat diwariskan lintas teknologi dan dijaga sebagai aset intelektual.",
+  metoFuncDiagKicker: "Diagnosis 21 Fungsi",
+  metoFuncDiagTitle: "Uji Tiap Fungsi dengan Tiga Lensa",
+  metoFuncDiagSub:
+    "Untuk setiap fungsi kritis: pertanyaan diagnosis yang menggores nyata, bar \"terdokumentasi & diaudit\" yang wajib dipenuhi, dan sinyal keropok yang harus Anda waspadai sejak dini.",
+  metoLevelEngineLabel: "Mesin level",
+  metoLevelFailLabel: "Gejala keropok",
+  metoLevelTriggerLabel: "Pemicu naik level",
+  metoLawCorLabel: "Turunan operasional",
+  metoLawBreachLabel: "Pelanggaran paling umum",
+  metoDiagQLabel: "Pertanyaan diagnosis",
+  metoDiagDocLabel: "Bar terdokumentasi & diaudit",
+  metoDiagFailLabel: "Sinyal keropok",
+  metoDocsUpLabel: "Menambahkan dari tier sebelumnya",
+  metoDocsSampleLabel: "Dokumen pembeda",
+  metoBandDiagLabel: "Diagnosis",
+  metoBandDoLabel: "Fokus intervensi",
+  metoBandLvLabel: "Level selaras",
   // Halaman Asesmen
   pgAsmKicker: "UMEA Maturity Index™",
   pgAsmTitle: "Asesmen Kematangan Usaha",
@@ -1048,6 +1073,31 @@ const UI_EN: Record<UIKey, string> = {
   metoCtaBtn: "Start Free Assessment",
   metoDisclaimer:
     "UMEA™, Minimum Business Law™, UMEA Master Matrix™, and UMEA Maturity Index™ are proprietary methodologies of GConsultant — protected as trademarks, copyrights, and trade secrets. Unauthorized use will be prosecuted.",
+  metoEngineKicker: "The UMI™ Engine — 6 Stages",
+  metoEngineTitle: "From 12 Answers to One Action Plan",
+  metoEngineSub:
+    "The full assessment pipeline: transparent from the first answer to the action plan — except the weight values, which remain locked as trade secrets.",
+  metoPrinKicker: "3 Eternal Principles",
+  metoPrinTitle: "Architecture That Guarantees Legacy",
+  metoPrinSub:
+    "Z-1, Z-2, Z-3 — engineering principles that let this methodology be inherited across technologies and defended as intellectual property.",
+  metoFuncDiagKicker: "Diagnosing 21 Functions",
+  metoFuncDiagTitle: "Test Every Function Through Three Lenses",
+  metoFuncDiagSub:
+    "For each critical function: a diagnostic question that cuts deep, the \"documented & audited\" bar you must meet, and the decay signal to watch for early.",
+  metoLevelEngineLabel: "Level engine",
+  metoLevelFailLabel: "Decay symptoms",
+  metoLevelTriggerLabel: "Upgrade trigger",
+  metoLawCorLabel: "Operational corollary",
+  metoLawBreachLabel: "Most common breach",
+  metoDiagQLabel: "Diagnostic question",
+  metoDiagDocLabel: "Documented & audited bar",
+  metoDiagFailLabel: "Decay signal",
+  metoDocsUpLabel: "Adds on top of the previous tier",
+  metoDocsSampleLabel: "Signature documents",
+  metoBandDiagLabel: "Diagnosis",
+  metoBandDoLabel: "Intervention focus",
+  metoBandLvLabel: "Aligned level",
   // Assessment page
   pgAsmKicker: "UMEA Maturity Index™",
   pgAsmTitle: "Business Maturity Assessment",

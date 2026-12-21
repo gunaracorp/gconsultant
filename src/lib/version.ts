@@ -7,6 +7,6 @@
  *   4. worklog.md
  * Badge footer & endpoint /api/status mengikuti file ini secara otomatis.
  */
-export const VERSI = "4.1.0";
+export const VERSI = "4.2.0";
 export const NAMA_RILIS = "GCONSULTANT AI SEARCH FULL POWER — GEO: llms.txt + robots AI allowlist + IndexNow + X-Robots-Tag";
 export const TANGGAL_RILIS = "2026-12-21";

@@ -1,5 +1,21 @@
 
 ---
+Task ID: 47 (umea-god-mode-metodologi-tier-max)
+Agent: Z.ai — Master Polymath Council Mode (CEO direk: dewan konsultasi/hukum/strategi/senior bisnis & manajemen)
+Task: Arahan pemilik — jadikan UMEA™ di /metodologi se-detail mungkin yang pernah ada (god mode, tier max).
+
+Work Log:
+- CATATAN LINGKUNGAN: sandbox di-recycle di tengah sesi — repo dipulihkan penuh dari GitHub (60a8841) sebelum eksekusi; nol kehilangan.
+- DATA (umea.ts, sumber kebenaran tunggal): +189 sel doktrin bilingual — 6 level × engine/failure/trigger; 21 fungsi × q/doc/fail (63 sel doktrin baru); 8 band × diag/do/lv; 3 hukum × cor/breach; 5 tier × up/sample; struktur baru UMEA_ENGINE_STEPS (6 tahap mesin UMI publik; bobot tetap trade secret — Z3/IP Fortress) + UMEA_PRINCIPLES (Z-1 Modular Eternity, Z-2 Content Outlives Code, Z-3 IP Fortress).
+- GUARD: validator diperluas per-field + UMEA_MASTER_VALID (8 guard) — fail-fast diperkuat.
+- UI: komponen /metodologi direkonstruksi 8 seksi (hukum+turunan · level 3 lensa · tabel 21 fungsi · diagnosis per 7 grup · tier+pembeda · mesin 6 tahap · band terperinci · prinsip Z + CTA terang tersendiri); i18n +30 kunci simetris ID/EN.
+- SEO: FAQ JSON-LD 4→7 (mesin, pemicu naik, gejala keropok) · +8 keyword · dateModified 2026-12-21.
+- RILIS: v4.2.0 sinkron 4 titik (package.json, version.ts, CHANGELOG [4.2.0], worklog ini) + README (riwayat + arah T47) + docs/UMEA_METHODOLOGY.md (tabel +236 sel).
+- VERIFIKASI: bun run build PASS · lint bersih · seo-audit + roadmap_check + readme-validate (lihat output commit).
+
+Stage Summary:
+- Fase 8 menguat: halaman metodologi kini doktrin lengkap terbuka untuk publik tanpa membocorkan trade secret — Roadmap tetap 68 ✅ / 11 🔄 / 20 ⬜ (#84 makin dalam).
+---
 Task ID: 46 (roadmap-t46-gsc-produksi-live)
 Agent: Z.ai — Master Polymath Council Mode
 Task: Pemilik lapor "add sitemap.xml di GSC" → verifikasi produksi + tutup langkah warisan #08/#09/#11/#32.

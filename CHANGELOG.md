@@ -2,6 +2,14 @@
 
 Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 
+## [4.2.0] — 2026-12-21 — UMEA™ God Mode: Metodologi Tier Max
+
+- **`/metodologi` direkonstruksi 8 seksi** — halaman metodologi terlengkap yang pernah ada: 3 Hukum + turunan operasional & pelanggaran umum · 6 Level + mesin/gejala keropok/pemicu naik · tabel 21 fungsi · **diagnosis 21 fungsi 3 lensa** (pertanyaan diagnosis / bar terdokumentasi / sinyal keropok, dikelompokkan 7 grup) · 5 tier + dokumen pembeda · **mesin UMI™ 6 tahap** · 8 band terperinci (diagnosis/fokus intervensi/level selaras) · 3 Prinsip Abadi Z-1/Z-2/Z-3.
+- **Data layer `umea.ts`** (sumber kebenaran tunggal): +189 sel doktrin bilingual ID/EN — UMEA_ENGINE_STEPS, UMEA_PRINCIPLES, dan per-entitas fields; tanpa membocorkan bobot (IP Fortress tetap terkunci).
+- **Guard fail-fast diperluas**: validasi per-field semua doktrin baru + `UMEA_MASTER_VALID` (8 guard) — data tidak konsisten = build gagal cepat.
+- **FAQ JSON-LD 4 → 7** (mesin 6 tahap, pemicu naik tingkat, gejala keropok) + 8 keyword baru; dateModified 2026-12-21.
+- i18n ID/EN simetris +30 kunci; visual tetap Royal Navy × Imperial Gold, responsif penuh.
+
 ## [4.1.0] — 2026-12-21 — AI Search Full Power: GEO (Generative Engine Optimization)
 
 ### Added

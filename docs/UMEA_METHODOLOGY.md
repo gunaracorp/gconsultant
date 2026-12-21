@@ -118,6 +118,25 @@ Hasil asesmen memetakan klien ke level UMEA™ dan tier dokumen yang direkomenda
 
 - `/metodologi` — peta metodologi untuk publik; `/asesmen` — mesin skor 12 soal → band UMI™.
 - Dataset dipakai lintas modul (funnel konsultasi, JSON-LD) tanpa duplikasi (Z1/Z2).
-- Guard integritas di akhir `umea.ts` memvalidasi jumlah elemen saat build/runtime:
-  6 level · 21 fungsi · 5 tier · 3 hukum · 12 pertanyaan — jika satu saja bergeser, aplikasi gagal cepat
-  (fail fast) alih-alih menampilkan metodologi yang tidak konsisten.
+- Guard integritas di akhir `umea.ts` memvalidasi jumlah elemen **dan kelengkapan field** saat build/runtime:
+  6 level (× mesin/keropok/pemicu) · 21 fungsi (× diagnosis/bar/keropok) · 5 tier (× pembeda/sampel) ·
+  3 hukum (× turunan/pelanggaran) · 12 pertanyaan · 6 tahap mesin · 3 prinsip Z · 8 band (× diagnosis/intervensi/level) —
+  jika satu saja bergeser atau kosong, `UMEA_MASTER_VALID` = false dan aplikasi gagal cepat (fail fast).
+
+## Ekspansi GOD MODE — v4.2.0 (T47, 2026-12-21)
+
+Doktrin dewan ditambahkan sebagai field per entitas (semua bilingual ID/EN, semuanya dari
+sumber kebenaran ini — tidak ada konten halaman yang mengarang sendiri):
+
+| Struktur | Field baru | Jumlah sel |
+|---|---|---:|
+| `UMEA_LEVELS` (6) | `engine*` (mesin level) · `failure*` (gejala keropok khas) · `trigger*` (pemicu wajib naik) | 36 |
+| `UMEA_FUNCTIONS` (21) | `q*` (pertanyaan diagnosis) · `doc*` (bar terdokumentasi & diaudit) · `fail*` (sinyal keropok) | 126 |
+| `UMI_BANDS` (8) | `diag*` (diagnosis band) · `do*` (fokus intervensi) · `lv` (level selaras) | 24 |
+| `UMEA_LAWS` (3) | `cor*` (turunan operasional) · `breach*` (pelanggaran paling umum) | 12 |
+| `UMEA_DOC_TIERS` (5) | `up*` (apa yang ditambahkan dari tier sebelumnya) · `sample*` (dokumen pembeda) | 20 |
+| `UMEA_ENGINE_STEPS` (6) | struktur baru — alur mesin UMI™ dari jawaban sampai rencana | 12 |
+| `UMEA_PRINCIPLES` (3) | struktur baru — Z-1 Modular Eternity · Z-2 Content Outlives Code · Z-3 IP Fortress | 6 |
+
+Total +236 sel doktrin. Batas IP tetap: nilai bobot, threshold, dan mapping internal mesin skor
+tidak dipublikasi di halaman publik (Lapisan 3).

@@ -745,6 +745,7 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 | 🟢 **Selesai v4.1.0** | **GEO Full Power**: llms.txt + llms-full.txt (2.880 layanan) · robots allowlist 35 crawler · IndexNow · X-Robots-Tag · hreflang x-default | [`CHANGELOG.md`](CHANGELOG.md) |
 | 🟢 **Selesai v4.0.0** | Katalog 2.337 layanan → 2.335 halaman baru (511 inti + 1.824 wilayah) · sitemap 4.008 | `worklog.md` Task 40–42 |
 | 🟢 **T45** | Roadmap #72 ✅ (CI audit) + #89 🔄 (UMI internal 76 Scalable + rencana T1–T5) + #90 🔄 (draf Laporan UMI Nasional v1.0) | `docs/UMI_INTERNAL_2026.md` · `docs/LAPORAN_UMI_NASIONAL.md` |
+| 🟢 **T47** | UMEA™ God Mode — `/metodologi` tier max: +189 sel doktrin bilingual (mesin 6 tahap, diagnosis 21 fungsi, pemicu level, band terperinci, prinsip Z), FAQ 7, guard 8 | `src/data/umea.ts` · `/metodologi` |
 | 🟢 **T46** | Produksi live v4.1.0 terverifikasi probe + GSC aktif (pemilik submit sitemap 4.008 URL) → #08/#09/#11/#32 ✅ | `worklog.md` T46 |
 | 🟡 **Berjalan** | Roadmap 99: Fase 9 *Skala Dunia & Warisan* — 68 ✅ / 11 🔄 / 20 ⬜ | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
 | 🟢 **Selesai T46** | GSC: properti diverifikasi + sitemap 4.008 URL disubmit pemilik (21 Des) · produksi v4.1.0 live · `indexnow-submit.sh` sekali opsional | bagian [GEO](#geo) |
@@ -758,6 +759,7 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 
 | Versi | Nama Rilis | Sorotan |
 |:---:|---|---|
+| **4.2.0** | *UMEA™ God Mode: Metodologi Tier Max* | `/metodologi` 8 seksi: mesin UMI™ 6 tahap · diagnosis 21 fungsi 3 lensa · pemicu naik tingkat per level · band terperinci · prinsip Z-1/Z-2/Z-3 · guard `UMEA_MASTER_VALID` |
 | **4.1.0** | *AI Search Full Power (GEO)* | llms.txt + llms-full.txt 2.880 layanan · robots allowlist 35 crawler (12 mesin pencari + 23 AI) · IndexNow · X-Robots-Tag · hreflang x-default |
 | **4.0.0** | *Katalog 2.337 Layanan* | 2.335 halaman baru (511 inti + 1.824 wilayah) → 2.880 layanan aktif · sitemap 4.008 · JSON-LD Service+Offer+HowTo per halaman |
 | **3.8.0** | *Garis IATA 2026* | Akreditasi travel agent: GoLite / GoStandard / GoGlobal + halaman pilar |
