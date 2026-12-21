@@ -32,11 +32,10 @@ jobs:
             curl -sf http://localhost:3000/api/status && break
             sleep 2
           done
+          curl -sf http://localhost:3000/api/status || { echo "::error::server gagal naik"; exit 1; }
 
       - name: Audit SEO 11 kriteria (seo-audit.py)
-        run: |
-          mkdir -p /home/z/my-project/.zscripts  # path output JSON skrip (absolut, sesuai skrip v1)
-          python3 scripts/seo-audit.py | tee audit-output.txt
+        run: python3 scripts/seo-audit.py | tee audit-output.txt
 
       - name: Gate kualitas — wajib PERFECT 100% + tanpa HIGH
         run: |

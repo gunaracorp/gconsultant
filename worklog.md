@@ -10,7 +10,15 @@ Work Log:
 - #90: docs/LAPORAN_UMI_NASIONAL.md v1.0 draf — instrumen terkunci, panel sukarela + opt-in, anti-manipulasi, cell n≥30, gerbang publikasi n≥200, struktur 10 bab edisi tahunan, etika UU PDP; TANPA data karangan.
 - #72: .github/workflows/seo-audit.yml — build → server standalone → seo-audit.py → gate PERFECT 100% + 0 HIGH → artefak; trigger push/mingguan/manual; mkdir path absolut .zscripts (kompabilitas runner).
 - MUTASI: ROADMAP_99 #72→✅, #89→🔄, #90→🔄; posisi 64✅/13🔄/22⬜; Lima Langkah di-refresh (#22/#73/#55/#61/#96); README badge+tabel+arah sinkron.
-- VERIFIKASI: roadmap_check.py + readme-validate.py wajib PASS (lihat output commit ini).
+- FOLLOW-UP T45 (CI runtime): run pertama GAGAL — 2 akar ditemukan & diperbaiki:
+  (1) seo-audit.py menulis JSON ke path absolut /home/z/... → Permission denied di runner
+      (runner bukan root) → output pindah ke repo-relative .zscripts/ (+.gitignore);
+  (2) konstanta SITE audit masih domain lama gunara.web.id (basukan sejak rebrand T33)
+      → 102 HIGH "canonical salah" = false positive + URL sampel kacau → SITE di-update ke
+      www.gconsultant.web.id (sinkron BRAND.siteUrl). Lokal: PERFECT 101/101, HIGH=0.
+  CI juga di-harden: server-wait wajib lulus (fail-fast bila server tidak naik).
+  Temuan nyata pertama CI: audit ternyata sudah lama salah sasaran domain — inilah nilai #72.
+- VERIFIKASI: roadmap_check.py OK (99/99; 64/13/22) · readme-validate.py PASS (892 baris) · audit lokal 101/101 HIGH=0.
 
 Stage Summary:
 - Fase 9 berjalan nyata: 2 langkah baru 🔄 berbukti + 1 langkah ✅; tanpa versi bump (aturan mutasi #3 — dokumen + CI).

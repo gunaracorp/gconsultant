@@ -11,9 +11,13 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 BASE = "http://localhost:3000"
-SITE = "https://gunara.web.id"
+# Domain kanonis aktif — WAJIB sinkron dengan src/lib/brand.ts (BRAND.siteUrl).
+# (T45: sebelumnya masih domain lama gunara.web.id → seluruh HIGH "canonical salah"
+#  pasca-rebrand T33 adalah false positive; CI menangkap bug ini.)
+SITE = "https://www.gconsultant.web.id"
 if "--full" in sys.argv:
     for i, a in enumerate(sys.argv):
         if a == "--base" and i + 1 < len(sys.argv):
@@ -219,7 +223,11 @@ def main():
     for sev, url, msg in sorted(issues, key=lambda x: (sev_rank.get(x[0], 9), x[1])):
         print(f"  [{sev}] {url} — {msg}")
 
-    with open("/home/z/my-project/.zscripts/seo-audit-last.json", "w") as f:
+    # Output JSON di .zscripts/ repo-relative (CI-safe: runner bukan root —
+    # path absolut /home/z/... Permission denied; kompatibilitas lokal tetap).
+    out_dir = Path(__file__).resolve().parent.parent / ".zscripts"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    with open(out_dir / "seo-audit-last.json", "w") as f:
         json.dump({"rows": rows, "issues": issues, "sitemap_count": len(sitemap_urls)}, f, indent=1)
     print("\nHasil disimpan: .zscripts/seo-audit-last.json")
 
