@@ -16,16 +16,17 @@
 
 Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `docs/blueprint/` · `src/data/umea.ts`.
 
-## Posisi Audit (11 Desember 2026)
+## Posisi Audit (11 Desember 2026 · diperbarui 21 Desember 2026 — T45)
 
-- **63 ✅ tuntas · 12 🔄 berjalan · 24 ⬜ menunggu** (dari 99).
+- **64 ✅ tuntas · 13 🔄 berjalan · 22 ⬜ menunggu** (dari 99) — sebelumnya 63/12/24 (audit 11 Desember 2026).
+- **Pembaruan T45 (21 Des 2026)** — #72 tuntas (CI `.github/workflows/seo-audit.yml`), #89 & #90 masuk 🔄 (self-assessment UMI internal 76 Scalable + draf Laporan Indeks UMI™ Nasional v1.0).
 - **FASE 8 TERTUTUP penuh** (Metodologi & Kekayaan Intelektual — 9 ✅ + 2 🔄: kit HKI `docs/hki/` dan draf
   whitepaper `docs/WHITEPAPER_UMEA.md` siap; ✅ formal menunggu bukti pengajuan DJKI dan publikasi).
 - **Kita kini di FASE 9 (Skala Dunia & Warisan)** — langkah aktif pertama: **#89** UMI™ internal dan
   **#90** Laporan Indeks UMI™ Nasional (#97 arsip warisan berjalan alami lewat worklog).
 - Peringatan warisan (masih relevan, dibawa dari README "Arah Pengembangan"): **#08 redeploy produksi** dan
   **#32 Search Console** adalah dua langkah 🔴 infrastruktur yang bergantung akses pemilik — selama belum tuntas,
-  seluruh SEO 1.680 URL bekerja di sandbox, belum di mata Google.
+  seluruh SEO 4.008 URL bekerja di sandbox, belum di mata Google (angka diperbarui T45).
 
 ## Fase 1 — Fondasi Platform & Integritas
 
@@ -132,7 +133,7 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 | 69 | Cross-linking pilar ↔ provinsi ↔ kota | ✅ | T38 |
 | 70 | Template WhatsApp siap-klik di seluruh CTA | ✅ | T26·T28 |
 | 71 | Routing email per departemen (sales/cs/finance) | ✅ | T35 |
-| 72 | Audit SEO rutin otomatis (pipeline `seo-audit.py`) | 🔄 | T27 (skrip ada; belum dijadwalkan) |
+| 72 | Audit SEO rutin otomatis (pipeline `seo-audit.py`) | ✅ | T45 — CI `.github/workflows/seo-audit.yml`: build → server → audit → gate PERFECT 100% + 0 HIGH; trigger push + mingguan |
 | 73 | AI Copilot konsultasi (SDK z-ai terpasang) | 🔄 | blueprint Strategi III |
 | 74 | Replikasi cetak biru vertikal (pola IATA → vertikal lain) | 🔄 | blueprint Strategi III |
 | 75 | Jaringan mitra 38 provinsi | ⬜ | blueprint Gerbang 5 |
@@ -159,8 +160,8 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 
 | # | Langkah | Status | Bukti |
 |:---:|---|:---:|---|
-| 89 | Penerapan UMEA™ ke organisasi sendiri (UMI ≥ 86) | ⬜ | blueprint bab eksekusi |
-| 90 | Laporan Indeks UMI™ Nasional (publikasi tahunan) | ⬜ | blueprint Strategi I |
+| 89 | Penerapan UMEA™ ke organisasi sendiri (UMI ≥ 86) | 🔄 | T45 — `docs/UMI_INTERNAL_2026.md`: UMI **76 Scalable** (jujur < 86) + rencana T1–T5 menuju 87→100 (`scripts/umi_internal.py`); tuntas saat T1–T2 terverifikasi |
+| 90 | Laporan Indeks UMI™ Nasional (publikasi tahunan) | 🔄 | T45 — draf `docs/LAPORAN_UMI_NASIONAL.md` v1.0 (metodologi + struktur edisi; tanpa data karangan); edisi perdana menunggu gerbang publikasi (n ≥ 200 + flag opt-in) |
 | 91 | Sertifikasi profesional UMEA™ (open-core) | ⬜ | blueprint Strategi I |
 | 92 | CaaS skala penuh (pendapatan berulang utama) | ⬜ | blueprint Strategi II |
 | 93 | Akademi pelatihan UMEA™ | ⬜ | usulan Dewan (T40) |
@@ -181,13 +182,14 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 4. **#53** Tetapkan harga master ISO 9001:2026 (kini placeholder 6 jt).
 5. **#87** Pengajuan formal DJKI: kit sudah siap (`docs/hki/PERMOHONAN_MEREK_UMEA.md`) — clearance PDKI dulu, lalu ajukan.
 
-**Bisa langsung dikerjakan Dewan tanpa menunggu:**
+**Bisa langsung dikerjakan Dewan tanpa menunggu:** *(#89 & #90 sudah dieksekusi T45 — kini 🔄;
+lanjutan masing-masing ada di dokumen rujukannya)*
 
-1. **#90** Draf Laporan Indeks UMI™ Nasional (metodologi & struktur publikasi tahunan).
-2. **#89** Self-assessment UMI™ internal GConsultant (12 soal → skor → rencana tindakan).
-3. **#22** Bangun mesin grafik regulasi (katalog 502 × wilayah 514 dalam satu query).
-4. **#73** Hidupkan AI Copilot konsultasi (SDK z-ai sudah di dependensi).
-5. **#55** Portal klien MVP (status progres berkas per klien).
+1. **#22** Bangun mesin grafik regulasi (katalog 2.880 × wilayah 514 dalam satu query).
+2. **#73** Hidupkan AI Copilot konsultasi (SDK z-ai sudah di dependensi).
+3. **#55** Portal klien MVP (status progres berkas per klien) — juga sumber panel klien #90.
+4. **#61** Kalender editorial blog (9 artikel ada; rutinitas belum) + flag opt-in asesmen untuk #90.
+5. **#96** Automasi operasional internal — jalankan T1–T3 rencana `docs/UMI_INTERNAL_2026.md`.
 
 ## Aturan Mutasi Roadmap
 

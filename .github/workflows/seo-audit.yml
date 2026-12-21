@@ -1,0 +1,56 @@
+name: SEO Audit Rutin
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 2 * * 1" # setiap Senin 02.00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Instal dependensi & build produksi
+        run: |
+          bun install
+          bun run build
+
+      - name: Jalankan server standalone
+        run: |
+          NODE_ENV=production bun .next/standalone/server.js &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:3000/api/status && break
+            sleep 2
+          done
+
+      - name: Audit SEO 11 kriteria (seo-audit.py)
+        run: |
+          mkdir -p /home/z/my-project/.zscripts  # path output JSON skrip (absolut, sesuai skrip v1)
+          python3 scripts/seo-audit.py | tee audit-output.txt
+
+      - name: Gate kualitas — wajib PERFECT 100% + tanpa HIGH
+        run: |
+          PERFECT=$(grep -oP 'PERFECT: \K[0-9]+/[0-9]+' audit-output.txt || true)
+          HIGH=$(grep -c '^\s*\[HIGH\]' audit-output.txt || true)
+          echo "PERFECT=$PERFECT HIGH=$HIGH"
+          if [ -z "$PERFECT" ]; then echo "::error::audit tidak menghasilkan skor"; exit 1; fi
+          if [ "${PERFECT%%/*}" != "${PERFECT##*/}" ]; then echo "::error::halaman gagal audit: $PERFECT"; exit 1; fi
+          if [ "$HIGH" -gt 0 ]; then echo "::error::isu HIGH ditemukan: $HIGH"; exit 1; fi
+
+      - name: Simpan artefak hasil audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-audit-${{ github.run_id }}
+          path: audit-output.txt
+          retention-days: 90

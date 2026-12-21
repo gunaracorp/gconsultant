@@ -10,6 +10,13 @@ Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 - **IndexNow**: kunci publik `/9c4f2b7ae6d1485fa0c3b8d17e2a64f9.txt` + `scripts/indexnow-submit.sh` — satu panggilan men-submit ±4.008 URL ke Bing, Yandex, Naver, Seznam & mitra IndexNow (jalankan setelah deploy).
 - **Header `X-Robots-Tag`** global (`all, max-image-preview:large, max-snippet:-1, max-video-preview:-1`) di `next.config.ts` — snippet penuh & pratinjau gambar besar untuk semua mesin.
 
+### Roadmap Fase 9 (T45 — 2026-12-21, tanpa version bump)
+
+- **Roadmap #72 ✅**: audit SEO otomatis dijadwalkan — `.github/workflows/seo-audit.yml` (build → server → audit 11 kriteria → gate PERFECT 100% + 0 HIGH; push + mingguan).
+- **Roadmap #89 🔄**: self-assessment UMI™ internal — `docs/UMI_INTERNAL_2026.md` + `scripts/umi_internal.py` (UMI 76 Scalable; rencana T1–T5 menuju ≥86/≥93; jawaban berbukti, tanpa klaim).
+- **Roadmap #90 🔄**: draf metodologi & struktur Laporan Indeks UMI™ Nasional — `docs/LAPORAN_UMI_NASIONAL.md` v1.0 (instrumen terkunci, panel sukarela, gerbang publikasi n≥200, tanpa data karangan).
+- Posisi Roadmap 99: **64 ✅ / 13 🔄 / 22 ⬜**; README + badge disinkronkan.
+
 ### Changed
 - **README rebuild internasional (52,7 KB, 891 baris)**: banner + typing SVG animasi, 11 diagram Mermaid (tambah GEO flowchart), 44 heading, badge telemetri hidup, katalog collapsible 2.880, seksi AI/GEO baru, struktur proyek, kontribusi, snake animation + workflow
 - **hreflang `x-default`** ditambahkan di seluruh tipe halaman (`pageMetadata` + `catalogMetadata` + `k2026Metadata`) — sinyal internasional lengkap untuk Google & mesin AI.
