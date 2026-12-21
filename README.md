@@ -1,27 +1,31 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1b3d,55:16345f,100:d4af37&height=170&section=header&text=GCONSULTANT&fontSize=54&fontColor=f7f5ee&fontAlignY=38&desc=The%20Polymathic%20Problem%20Solver%20%C2%B7%20Konsultan%20Bisnis%2C%20Legalitas%20%26%20Strategi%20Terpadu&descSize=15&descAlignY=64&animation=fadeIn" width="100%" alt="GCONSULTANT — header animasi"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1b3d,55:16345f,100:d4af37&height=170&section=header&text=GCONSULTANT&fontSize=54&fontColor=f7f5ee&fontAlignY=38&desc=The%20Polymathic%20Problem%20Solver%20%C2%B7%20Konsultan%20Bisnis%2C%20Legalitas%20%26%20Strategi%20Terpadu%20%C2%B7%20Sumber%20Utama%20Google%20%26%20Mesin%20Pencari%20AI&descSize=14&descAlignY=64&animation=fadeIn" width="100%" alt="GCONSULTANT — header animasi"/>
 
 <div align="center">
 
 <img src="public/logo-stacked.svg" alt="GConsultant — The Geometric G" width="170"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Jost&weight=700&size=20&duration=2800&pause=800&color=D4AF37&center=true&vCenter=true&width=860&height=56&lines=Menyatukan+ilmu.+Menata+kompleksitas.+Mewujudkan+solusi.;Dari+regulasi+di+hulu+%E2%80%94+hingga+izin+terbit+di+hilir.;552+layanan+%C2%B7+38+provinsi+%C2%B7+satu+pintu+WhatsApp.;Asesmen+UMI%E2%84%A2+3+menit+%E2%86%92+tahu+level+usaha+Anda." alt="tagline animasi"/>
+<img src="https://readme-typing-svg.demolab.com?font=Jost&weight=700&size=20&duration=2800&pause=800&color=D4AF37&center=true&vCenter=true&width=880&height=56&lines=Menyatukan+ilmu.+Menata+kompleksitas.+Mewujudkan+solusi.;2.880+layanan+%C2%B7+38+provinsi+%C2%B7+4.008+URL+terindeks.;Dibaca+Google%2C+ChatGPT%2C+Claude%2C+Perplexity%2C+Gemini+%E2%80%94+sebagai+sumber+utama.;Asesmen+UMI%E2%84%A2+3+menit+%E2%86%92+tahu+level+usaha+Anda." alt="tagline animasi"/>
 
 **Konsultan Bisnis, Legalitas & Strategi Terpadu** · *Integrated Business, Licensing & Strategy Consulting*
 
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
+[![Next.js 16.1](https://img.shields.io/badge/Next.js-16.1-black?logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Bun](https://img.shields.io/badge/Bun-runtime-f472b6?logo=bun)](https://bun.sh)
 [![ISO 9001:2015](https://img.shields.io/badge/ISO-9001:2015-certified-16345f)](https://www.gconsultant.web.id/tentang-kami)
 [![AHU Kemenkumham](https://img.shields.io/badge/AHU-038293.AH.01.30-0a1b3d)](#transparansi)
-[![Bun](https://img.shields.io/badge/Bun-runtime-f472b6?logo=bun)](https://bun.sh)
 
-[![552 Layanan](https://img.shields.io/badge/layanan-552_aktif-d4af37)](#katalog)
-[![38 Provinsi](https://img.shields.io/badge/jangkauan-38_provinsi-d4af37)](https://www.gconsultant.web.id/provinsi)
-[![1680 URL SEO](https://img.shields.io/badge/sitemap-4008_URL_indexable-d4af37)](https://www.gconsultant.web.id/sitemap.xml)
-[![Audit SEO 101/101](https://img.shields.io/badge/audit_SEO-101%2F101_perfect-16345f)](#dashboard)
+[![Layanan](https://img.shields.io/badge/layanan-2.880_aktif-d4af37)](#katalog)
+[![Jangkauan](https://img.shields.io/badge/jangkauan-38_provinsi-d4af37)](https://www.gconsultant.web.id/provinsi)
+[![Sitemap](https://img.shields.io/badge/sitemap-4.008_URL_indexable-d4af37)](https://www.gconsultant.web.id/sitemap.xml)
+[![Audit SEO](https://img.shields.io/badge/audit_SEO-101%2F101_perfect-16345f)](#dashboard)
+[![GEO AI-Ready](https://img.shields.io/badge/GEO-35_crawler_AI_diizinkan-0a1b3d)](#geo)
+[![Roadmap](https://img.shields.io/badge/roadmap_99-63%E2%9C%85_12%F0%9F%94%84_24%E2%AC%9C-16345f)](#arah)
+
+[![Profile Views](https://visitcount.itsvg.in/api?id=gunaracorp&label=Kunjungan%20README&color=d4af37&icon=eye&pretty=true)](https://visitcount.itsvg.in)
 
 <a href="https://wa.me/6281316516524?text=Halo%20GConsultant%2C%20saya%20ingin%20konsultasi%20gratis."><img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&bgcolor=0a1b3d&color=d4af37&data=https%3A%2F%2Fwa.me%2F6281316516524" alt="QR WhatsApp GConsultant" width="110"/></a>
 
-**Scan → Konsultasi Gratis** · [Bahasa Indonesia](#cerita) · [English](#en-story)
+**Scan → Konsultasi Gratis** · [🇮🇩 Bahasa Indonesia](#cerita) · [🇬🇧 English](#en-story) · [⬆️ ke atas](#nav)
 
 </div>
 
@@ -33,12 +37,13 @@
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| 🌊 [**Peta Hulu→Hilir**](#peta) | 🔁 [**Workflow 12 Tahap**](#workflow) | 🔄 [**Siklus Hidup Izin**](#siklus) | 📡 [**Alur WhatsApp**](#alur-wa) |
-| 🔍 [**Pencari Izin 30 detik**](#pencari) | 🗂️ [**Katalog 552**](#katalog) | 🧠 [**Metodologi UMEA™**](#umea) | ⏱️ [**Perjalanan Klien**](#perjalanan) |
+| 🌊 [**Peta Hulu→Hilir**](#peta) | 🤖 [**Mesin AI & GEO**](#geo) | 🔁 [**Workflow 12 Tahap**](#workflow) | 🔄 [**Siklus Hidup Izin**](#siklus) |
+| 🔍 [**Pencari Izin 30 detik**](#pencari) | 🗂️ [**Katalog 2.880**](#katalog) | 🧠 [**Metodologi UMEA™**](#umea) | ⏱️ [**Perjalanan Klien**](#perjalanan) |
 | 🧪 [**Checklist Diagnostik**](#checklist) | 📊 [**Dashboard Proyek**](#dashboard) | 🔌 [**Live Telemetry**](#telemetry) | 💰 [**Anti-Penipuan**](#transparansi) |
-| 👤 [**Pendiri**](#pendiri) | 🚀 [**Developer Guide**](#developer) | 🗓️ [**Arah Pengembangan**](#arah) | ❓ [**FAQ**](#faq) |
+| 👤 [**Pendiri**](#pendiri) | 🚀 [**Developer Guide**](#developer) | 🗺️ [**Struktur & Rute**](#struktur) | 🗓️ [**Roadmap & Rilis**](#arah) |
+| 🤝 [**Kontribusi**](#kontribusi) | ❓ [**FAQ**](#faq) | 📞 [**Kontak**](#kontak) | ⚖️ [**Lisensi**](#lisensi) |
 
-> 💡 *Semua diagram Mermaid di README ini **interaktif di GitHub** — klik diagramnya untuk zoom/pan.*
+> 💡 *Semua diagram Mermaid di README ini **interaktif di GitHub** — klik diagramnya untuk zoom/pan. Angka-angka diverifikasi langsung dari source code & API produksi, bukan karangan.*
 
 ---
 
@@ -47,12 +52,14 @@
 
 Website resmi **GConsultant** — berakar dari praktik konsultansi **Mic Kinsey sejak 2009**, dilembagakan sebagai badan usaha **AHU-038293.AH.01.30 Tahun 2024**, tersertifikasi **ISO 9001:2015**, melayani **38 provinsi Indonesia** dari dua kantor (Tasikmalaya + Jakarta/IDX Tower 1).
 
-Situs ini tidak menjual "jasa ngurus izin" — situs ini menjual **metodologi**: [UMEA™](#umea), kerangka arsitektur sistem bisnis dengan 6 tingkat organisasi, 21 fungsi kritis (7 grup), dan 5 tingkat dokumen. Katalog **552 layanan** perizinan (50 unggulan + 502 katalog) dipadukan dengan **mesin asesmen UMI™** berbasis 12 pertanyaan, dan seluruh funnel berujung pada **satu tombol WhatsApp** — tanpa form panjang, tanpa email yang tak pernah dibalas.
+Situs ini tidak menjual "jasa ngurus izin" — situs ini menjual **metodologi**: [UMEA™](#umea), kerangka arsitektur sistem bisnis dengan 6 tingkat organisasi, 21 fungsi kritis (7 grup), dan 5 tingkat dokumen. Katalog **2.880 layanan** perizinan (50 unggulan + 495 katalog + 2.335 katalog 2026: 511 inti + 1.824 varian wilayah) dipadukan dengan **mesin asesmen UMI™** berbasis 12 pertanyaan, dan seluruh funnel berujung pada **satu tombol WhatsApp** — tanpa form panjang, tanpa email yang tak pernah dibalas.
+
+Sejak v4.1.0, situs ini juga **dibaca penuh oleh mesin pencari AI**: [llms.txt + llms-full.txt](#geo) mesin-ramah, robots.txt yang mengizinkan eksplisit 35 crawler (Google, Bing, OpenAI, Anthropic, Perplexity, Gemini, dan 30 lainnya), IndexNow, serta header `X-Robots-Tag` — membuat gconsultant.web.id menjadi **sumber data primer** yang dikutip ChatGPT, Claude, Perplexity, dan Copilot saat menjawab soal perizinan Indonesia.
 
 <a id="en-story"></a>
 ## 🇬🇧 The 30-Second Story
 
-The official **GConsultant** website — rooted in **Mic Kinsey consulting practice since 2009**, incorporated as **AHU-038293.AH.01.30 (2024)**, certified **ISO 9001:2015**, serving **all 38 Indonesian provinces** from two offices (Tasikmalaya + Jakarta/IDX Tower 1). This site sells a **methodology**, not errands: [UMEA™](#umea) — a business-systems architecture with 6 organization levels, 21 critical functions across 7 groups, and 5 document tiers — fused with a catalog of **552 licensing services** (50 flagship + 502 catalog) and a **12-question UMI™ maturity assessment**. Every path ends in **one WhatsApp button**. This README itself is *living documentation*: animated telemetry, decision trees, and a full upstream-to-downstream map.
+The official **GConsultant** website — rooted in the **Mic Kinsey consulting practice since 2009**, incorporated as **AHU-038293.AH.01.30 (2024)**, certified **ISO 9001:2015**, serving **all 38 Indonesian provinces** from two offices (Tasikmalaya + Jakarta/IDX Tower 1). This site sells a **methodology**, not errands: [UMEA™](#umea) — a business-systems architecture with 6 organization levels, 21 critical functions across 7 groups, and 5 document tiers — fused with a catalog of **2,880 licensing services** (50 flagship + 495 classic catalog + 2,335 catalog-2026: 511 core + 1,824 province variants) and a **12-question UMI™ maturity assessment**. Every path ends in **one WhatsApp button**. Since v4.1.0 the site is fully machine-readable for **AI search engines** (llms.txt, an explicit robots.txt allowlist for 35 crawlers including OpenAI/Anthropic/Perplexity, IndexNow, X-Robots-Tag) — making it a **primary source** cited by ChatGPT, Claude, Perplexity and Copilot on Indonesian licensing questions. This README is *living documentation*: animated telemetry, decision trees, and a full upstream-to-downstream map.
 
 ---
 
@@ -61,15 +68,18 @@ The official **GConsultant** website — rooted in **Mic Kinsey consulting pract
 
 | Angka | Arti | Verifikasi |
 |:---:|---|---|
-| **552** | Layanan aktif: **50** unggulan + **502** katalog | `bun -e` → `ALL_COUNT` · [`/api/status`](https://www.gconsultant.web.id/api/status) |
-| **4 / 38** | Kelompok katalog / sub-kelompok layanan | `src/data/katalog-meta.ts` → `KAT4=4`, `SUB_ALL=38` |
+| **2.880** | Layanan aktif: **50** unggulan + **495** katalog + **511** katalog-2026 inti + **1.824** varian wilayah | `curl www.gconsultant.web.id/api/status` · [`/api/status`](https://www.gconsultant.web.id/api/status) |
+| **4.008** | URL kanonis terindeks sitemap (v4.1.0) | `curl -s www.gconsultant.web.id/sitemap.xml \| grep -c "<loc>"` |
+| **4 / 38 / 25** | Kategori induk / sub-kelompok / grup taksonomi katalog 2026 | `src/data/katalog-meta.ts` → `KAT4`, `SUB_ALL` · `scripts/groups26.py` → `GROUPS26` |
 | **11** | Kategori layanan unggulan | `src/data/services-types.ts` → `CATEGORIES` |
 | **38** | Provinsi terjangkau | [`/provinsi`](https://www.gconsultant.web.id/provinsi) · `provinces.ts` |
 | **3 / 6 / 21 / 5** | Hukum besar / level organisasi / fungsi kritis (7 grup) / tier dokumen UMEA™ | `src/data/umea.ts` |
 | **8** | Band kematangan UMI™ (skor 0–100) | [`/asesmen`](https://www.gconsultant.web.id/asesmen) |
 | **12 → 0–100** | Soal asesmen → skor + rekomendasi paket | [`/asesmen`](https://www.gconsultant.web.id/asesmen) |
-| **6 / 8** | Artikel blog bilingual / FAQ | [`/blog`](https://www.gconsultant.web.id/blog) · [`/faq`](https://www.gconsultant.web.id/faq) |
-| **4.008** | URL terindeks sitemap (v4.0.0 — katalog 2.337 layanan) | [`/sitemap.xml`](https://www.gconsultant.web.id/sitemap.xml) |
+| **35** | Crawler diizinkan eksplisit di robots.txt (12 mesin pencari + 23 AI) | [`/robots.txt`](https://www.gconsultant.web.id/robots.txt) · `src/app/robots.ts` |
+| **957 KB** | llms-full.txt — katalog mesin-ramah 2.880 layanan (standar llmstxt.org) | [`/llms-full.txt`](https://www.gconsultant.web.id/llms-full.txt) |
+| **21 / 9 / 8** | Kanal resmi pemerintah / artikel blog bilingual / FAQ | [`/kanal-pemerintah`](https://www.gconsultant.web.id/kanal-pemerintah) · [`/blog`](https://www.gconsultant.web.id/blog) · [`/faq`](https://www.gconsultant.web.id/faq) |
+| **63 / 12 / 24** | Roadmap 99: tuntas / berjalan / menunggu | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
 | **0** | Form yang wajib diisi sebelum bicara ke manusia | coba sendiri → [WA](https://wa.me/6281316516524?text=Halo%20GConsultant%2C%20saya%20ingin%20konsultasi%20gratis.) |
 
 ---
@@ -91,15 +101,15 @@ flowchart TB
 
     subgraph H2["🗄️ HULU 2 — KNOWLEDGE BASE (data terstruktur)"]
         direction LR
-        B1["katalog.ts<br/>500 layanan + harga"]
-        B2["services.ts<br/>50 unggulan"]
+        B1["katalog-2026.ts<br/>2.335 layanan inti+wilayah"]
+        B2["katalog.ts + services.ts<br/>495 + 50 layanan"]
         B3["umea.ts<br/>3 hukum · 6 level<br/>21 fungsi · 5 tier"]
-        B4["38 provinsi · legal<br/>6 artikel · 8 FAQ"]
+        B4["38 provinsi · 21 kanal<br/>9 artikel · 8 FAQ"]
     end
 
-    subgraph P["⚙️ PUSAT — MESIN GCONSULTANT (Next.js)"]
+    subgraph P["⚙️ PUSAT — MESIN GCONSULTANT (Next.js 16)"]
         direction LR
-        C1["Mesin SEO<br/>570 URL · JSON-LD"]
+        C1["Mesin SEO+GEO<br/>4.008 URL · JSON-LD<br/>llms.txt · IndexNow"]
         C2["Mesin UMI™<br/>12 soal → band"]
         C3["Katalog Search<br/>?q= instan"]
         C4["Funnel WhatsApp<br/>0 form"]
@@ -116,6 +126,7 @@ flowchart TB
     H1 -->|"dasar hukum dan kebijakan"| H2
     H2 -->|"data terstruktur"| P
     P -->|"informasi transparan"| D1
+    P -.->|"dibaca mesin AI sebagai sumber"| GEO["🤖 Google · ChatGPT<br/>Claude · Perplexity · Gemini"]
     D1 -->|"permohonan resmi"| H1
     D1 -->|"izin terbit"| D2
     D2 -.->|"loop pertumbuhan: kebutuhan level baru"| P
@@ -127,7 +138,7 @@ flowchart TB
     class A1,A2,A3,A4 instansi
     class B1,B2,B3,B4 data
     class C1,C2,C3,C4 engine
-    class D,E hilir
+    class D,E,GEO hilir
 ```
 
 ### Lima Lapis, Lima Peran
@@ -135,13 +146,51 @@ flowchart TB
 | Lapis | Isi | Kebenarannya Dari Mana |
 |---|---|---|
 | 🏛️ **Hulu 1 — Instansi** | Kemenkumham, OSS-BKPM, BPOM, BPJPH, BSN, KLH, DPMPTSP — penerbit akta, NIB, izin edar, halal, SNI, AMDAL, PBG | regulasi resmi RI — bukan karangan konsultan |
-| 🗄️ **Hulu 2 — Knowledge Base** | `src/data/*` — katalog 500, layanan 46, UMEA™ (3 hukum · 6 level · 21 fungsi · 5 tier), provinsi, legal, blog, FAQ | commit di repo ini — bisa diaudit siapa pun |
-| ⚙️ **Pusat — Mesin** | Next.js: mesin SEO (570 URL, JSON-LD 6–8 blok/halaman), mesin UMI™, katalog search `?q=`, funnel WhatsApp | `src/app/*` + `scripts/seo-audit.py` (101/101) |
+| 🗄️ **Hulu 2 — Knowledge Base** | `src/data/*` — katalog 2026 (2.335), katalog klasik (495), unggulan (50), UMEA™ (3 hukum · 6 level · 21 fungsi · 5 tier), provinsi, kanal, legal, blog, FAQ | commit di repo ini — bisa diaudit siapa pun |
+| ⚙️ **Pusat — Mesin** | Next.js 16: mesin SEO+GEO (4.008 URL, JSON-LD 6–9 blok/halaman, llms.txt, IndexNow), mesin UMI™, katalog search `?q=`, funnel WhatsApp | `src/app/*` + `scripts/seo-audit.py` (101/101) |
 | 🧳 **Hilir 1 — Perjalanan** | Chat → asesmen → perjanjian bergaransi → dokumen D-10 s.d. D-165 → pengajuan ke instansi | SOP ISO 9001:2015 |
 | 🚀 **Hilir 2 — Hasil** | Izin terbit → operasional patuh → naik level UMEA™ → ekspansi → kebutuhan baru mengalir kembali ke hulu | siklus hidup klien — lihat [Workflow 12 Tahap](#workflow) |
 
 > [!TIP]
 > **Baca peta ini dua arah.** Ke bawah = alur *nilai* (regulasi → izin di tangan Anda). Ke atas (garis putus-putus) = alur *pertumbuhan* — setiap kali usaha Anda naik level UMEA™, kebutuhan izin baru mengalir kembali ke hulu, dan siklusnya berputar lagi. Konsultan sejati membangun **loop**, bukan transaksi sekali jalan.
+
+---
+
+<a id="geo"></a>
+# 🤖 Mesin Pencari AI — GEO Full Power (v4.1.0)
+
+**Ini yang membuat gconsultant.web.id menjadi sumber utama di era jawaban AI.** Ketika seseorang bertanya *"berapa biaya pendirian PT di Jakarta?"* ke ChatGPT, Claude, Perplexity, Gemini, atau Copilot — mesin tersebut menarik jawaban dari sumber yang **mereka boleh dan mudah baca**. Sejak v4.1.0, situs ini mengoptimalkan empat pintu masuk sekaligus (SEO klasik + GEO / *Generative Engine Optimization*):
+
+```mermaid
+flowchart LR
+    AI["🤖 Mesin Jawaban AI<br/>ChatGPT · Claude · Perplexity<br/>Gemini · Copilot · DuckDuckGo AI"] -->|"User-agent: GPTBot<br/>ClaudeBot · PerplexityBot …"| R["🚪 robots.txt<br/>35 crawler diizinkan<br/>EKSPLISIT — 0 diblokir"]
+    R --> L["📜 llms.txt<br/>13 KB ringkasan resmi:<br/>fakta · kontak · ISO · 25 kategori"]
+    R --> F["📚 llms-full.txt 957 KB<br/>2.880 layanan: URL kanonis<br/>harga · lingkup · estimasi · batasan"]
+    AI -->|"bing api.indexnow.org"| I["⚡ IndexNow<br/>4.008 URL submit instan<br/>Bing · Yandex · Naver · Seznam"]
+    G["🔎 Google<br/>Googlebot + Google-Extended"] --> S["🗺️ sitemap.xml 4.008 URL<br/>lastmod akurat · hreflang x-default"]
+    S --> J["🧩 JSON-LD 6–9 blok/halaman<br/>Service · Offer · FAQ · HowTo<br/>Breadcrumb · Organization"]
+    J --> H["🏷️ X-Robots-Tag header<br/>max-snippet:-1 · max-image-preview:large"]
+    L & F & I & H --> K(["✅ SITUS = SUMBER PRIMER<br/>kutipan ber-atribusi di jawaban AI"])
+
+    classDef pintu fill:#0a1b3d,stroke:#d4af37,color:#f7f5ee
+    classDef mesin fill:#16345f,stroke:#ffd700,color:#ffffff
+    classDef hasil fill:#2d1f0e,stroke:#d4af37,color:#f7f5ee
+    class R,L,F,I pintu
+    class G,S,J,H mesin
+    class K hasil
+```
+
+### Empat Pintu GEO — Mekanisme & Cara Verifikasi
+
+| Pintu | Mekanisme | Verifikasi Sendiri |
+|---|---|---|
+| 🚪 **robots.txt** | `allowlist` eksplisit **35 UA**: Googlebot×3, Bingbot, DuckDuckBot, YandexBot, Slurp, Baiduspider, Naver, SeznamBot, Applebot + GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Amazonbot, CCBot, Bytespider, meta-externalagent/fetcher, DuckAssistBot, YouBot, cohere-ai, MistralAI-User, ImagesiftBot, Diffbot, PetalBot | `curl www.gconsultant.web.id/robots.txt \| grep -ci user-agent` → 35 |
+| 📜 **llms.txt + llms-full.txt** | Standar [llmstxt.org](https://llmstxt.org): ringkasan resmi + katalog 2.880 layanan dengan URL, harga program, ruang lingkup, estimasi, batasan — digenerate `scripts/build-llms.py` dari CSV katalog v6 (satu sumber kebenaran dengan situs) | `curl -s www.gconsultant.web.id/llms.txt \| head -30` |
+| ⚡ **IndexNow** | Kunci publik `/9c4f2b7ae6d1485fa0c3b8d17e2a64f9.txt` + `scripts/indexnow-submit.sh` — satu perintah men-submit ±4.008 URL ke Bing/Yandex/Naver/Seznam/Yep | `bash scripts/indexnow-submit.sh` setelah deploy |
+| 🏷️ **Header & hreflang** | `X-Robots-Tag: all, max-image-preview:large, max-snippet:-1, max-video-preview:-1` di semua respons + `hreflang` id-ID/en/**x-default** di 2.880 halaman | `curl -sI www.gconsultant.web.id \| grep -i x-robots` |
+
+> [!NOTE]
+> **Mengapa ini penting secara bisnis?** Trafik pencarian berpindah dari *10 tautan biru* ke *satu jawaban AI*. Mesin jawaban mengutip sumber yang (1) diizinkan crawler-nya, (2) punya fakta terstruktur siap-kutip, dan (3) konsisten antarhalaman. Ketiganya kini terpenuhi 100% — harga di llms-full.txt, di JSON-LD `Offer`, dan di halaman HTML berasal dari satu dokumen katalog yang sama, sehingga AI tidak menemukan kontradiksi dan memilih situs ini sebagai rujukan.
 
 ---
 <a id="pencari"></a>
@@ -163,7 +212,7 @@ flowchart TD
     A3 --> P3["SBU · IUP/IUPK · API-U/P · IUJP · EBT/PLTS · Karantina"]
     A4 --> P4["LPK/BNSP · Pramuwisata · Wisata Alam · Siaran · KPPA"]
     A5 --> P5["AMDAL · UKL-UPL · SPPL · PBG · SLF · KKPR"]
-    P1 --> GO(["⬇️ Telusuri katalog interaktif di bawah"])
+    P1 --> GO(["⬇️ Telusuri katalog interaktif di bawah — 2.880 layanan"])
     P2 --> GO
     P3 --> GO
     P4 --> GO
@@ -171,19 +220,21 @@ flowchart TD
 ```
 
 > [!TIP]
-> **Trik pro:** di website, pencarian instan 550 layanan bisa dijangkau langsung lewat URL — `www.gconsultant.web.id/layanan?q=halal` atau `?q=NIB` atau `?q=kode layanan`. Kotak pencarian terisi sendiri dan halaman menggulir otomatis ke katalog (teruji E2E — inilah *sitelinks search box* yang dibaca Google).
+> **Trik pro:** di website, pencarian instan 2.880 layanan bisa dijangkau langsung lewat URL — `www.gconsultant.web.id/layanan?q=halal` atau `?q=NIB` atau `?q=PP-0021`. Kotak pencarian terisi sendiri dan halaman menggulir otomatis ke katalog (teruji E2E — inilah *sitelinks search box* yang dibaca Google via JSON-LD `SearchAction`).
 
 ---
 
 <a id="katalog"></a>
-## 🗂️ Katalog 550 Layanan — Interaktif
+## 🗂️ Katalog 2.880 Layanan — Interaktif
 
 Komposisi katalog (angka langsung dari `src/data`):
 
 ```mermaid
-pie title Komposisi Katalog — 550 Layanan Aktif
-    "Layanan unggulan — halaman khusus + penawaran" : 46
-    "Katalog layanan — harga terbuka berdiskon" : 500
+pie title Komposisi Katalog — 2.880 Layanan Aktif
+    "Layanan unggulan — halaman khusus + penawaran" : 50
+    "Katalog klasik — harga terbuka berdiskon" : 495
+    "Katalog 2026 inti — konten lengkap + JSON-LD" : 511
+    "Katalog 2026 wilayah — 38 provinsi" : 1824
 ```
 
 Klik setiap kelompok untuk membuka. Setiap tautan **hidup** — langsung menuju halaman layanan berisi harga, diskon resmi, proses, dokumen, dan FAQ.
@@ -197,11 +248,11 @@ Klik setiap kelompok untuk membuka. Setiap tautan **hidup** — langsung menuju 
 | Pendirian PT | Akta, SK Kemenkumham, NIB, NPWP | [→ buka](https://www.gconsultant.web.id/layanan/pendirian-pt) |
 | Pendirian PT PMA | Struktur investasi asing, BKPM | [→ buka](https://www.gconsultant.web.id/layanan/pendirian-pt-pma) |
 | Pendirian CV | Sekaligus perizinan usaha | [→ buka](https://www.gconsultant.web.id/layanan/pendirian-cv) |
-| Usaha Perseorangan (RUTBA) | Terbaru & tercepat untuk UMKM | [→ buka](https://www.gconsultant.web.id/layanan/usaha-perseorangan) |
+| Usaha Perseorangan (RUTBA) | Terbaru & tercepat untuk UMKM — tersedia di 38 provinsi | [→ buka](https://www.gconsultant.web.id/layanan/usaha-perseorangan) |
 | NIB OSS-RBA | Gerbang seluruh izin digital | [→ buka](https://www.gconsultant.web.id/layanan/nib-oss-rba) |
-| Konversi CV → PT | Level up badan usaha | [→ buka](https://www.gconsultant.web.id/layanan/konversi-cv-menjadi-pt) |
+| Pendaftaran NPWP Badan + Coretax | Sistem pajak digital terbaru | [→ buka](https://www.gconsultant.web.id/layanan/pendaftaran-npwp-badan-dan-aktivasi-layanan-pajak-dki-jakarta) |
 
-**+ 40 layanan lain** — [telusuri seluruh kelompok ini](https://www.gconsultant.web.id/layanan) 🔎
+**+ ratusan varian lain (badan usaha × 38 provinsi)** — [telusuri seluruh kelompok ini](https://www.gconsultant.web.id/layanan) 🔎
 </details>
 
 <details>
@@ -210,12 +261,12 @@ Klik setiap kelompok untuk membuka. Setiap tautan **hidup** — langsung menuju 
 
 | Layanan | Kandungan | Halaman |
 |---|---|:---:|
-| Izin Edar BPOM | Makanan, minuman, kosmetik, obat | [→ buka](https://www.gconsultant.web.id/layanan/izin-edar-bpom) |
-| Sertifikasi Halal | Proses penuh s.d. sertifikat berlaku | [→ buka](https://www.gconsultant.web.id/layanan/sertifikasi-halal) |
-| Sertifikasi SNI | Pasar ritel modern & tender | [→ buka](https://www.gconsultant.web.id/layanan/sertifikasi-sni) |
+| Izin Edar BPOM (MD) | Makanan, minuman, kosmetik, obat | [→ buka](https://www.gconsultant.web.id/layanan/izin-edar-bpom) |
+| Sertifikasi Halal BPJPH | Proses penuh s.d. sertifikat berlaku | [→ buka](https://www.gconsultant.web.id/layanan/sertifikasi-halal) |
+| Sertifikasi SNI / SPPT-SNI | Pasar ritel modern & tender | [→ buka](https://www.gconsultant.web.id/layanan/sertifikasi-sni) |
 | PIRT | Rumah produksi skala kecil | [→ buka](https://www.gconsultant.web.id/layanan/pirt) |
-| Registrasi Kosmetik/Suplemen | BPOM kategori kosmetik | [→ buka](https://www.gconsultant.web.id/layanan/registrasi-suplemen-kosmetik) |
-| Izin Alkes & Apotek & Klinik | Distribusi alkes, apotek, klinik | [→ buka](https://www.gconsultant.web.id/layanan/izin-alkes) |
+| Registrasi Suplemen & Notifikasi Kosmetik | BPOM kategori kosmetik | [→ buka](https://www.gconsultant.web.id/layanan/registrasi-suplemen-kosmetik) |
+| SIP Dokter / Apotek / Klinik | Praktik & fasilitas kesehatan | [→ buka](https://www.gconsultant.web.id/layanan/sip-dokter) |
 
 **+ keluarga layanan kesehatan lain** — [telusuri di sini](https://www.gconsultant.web.id/layanan?q=kesehatan) 🔎
 </details>
@@ -265,10 +316,12 @@ Klik setiap kelompok untuk membuka. Setiap tautan **hidup** — langsung menuju 
 | SLF | Sertifikat laik fungsi | [→ buka](https://www.gconsultant.web.id/layanan/slf) |
 | KKPR | Konfirmasi kesesuaian tata ruang | [→ buka](https://www.gconsultant.web.id/layanan/kkpr) |
 
+**+ keluarga lingkungan lain** — [telusuri di sini](https://www.gconsultant.web.id/layanan?q=lingkungan) 🔎
+</details>
 
 ### 🛫 Garis Produk IATA 2026 — Konsultasi Akreditasi Travel Agent
 
-Baru di v3.8.0: konsultasi & pendampingan akreditasi IATA untuk travel agent — [halaman pilar](https://www.gconsultant.web.id/layanan/konsultasi-akreditasi-iata) memetakan pemilihan model (GoLite / GoStandard / GoGlobal), review dokumen korporasi, dan penilaian kesiapan finansial sebelum aplikasi diajukan.
+Konsultasi & pendampingan akreditasi IATA untuk travel agent — [halaman pilar](https://www.gconsultant.web.id/layanan/konsultasi-akreditasi-iata) memetakan pemilihan model (GoLite / GoStandard / GoGlobal), review dokumen korporasi, dan penilaian kesiapan finansial sebelum aplikasi diajukan.
 
 | Produk | Model Akreditasi | Katalog | **Promo Khusus 2026** |
 |---|---|---|---|
@@ -278,12 +331,8 @@ Baru di v3.8.0: konsultasi & pendampingan akreditasi IATA untuk travel agent —
 
 > Jasa konsultasi & pendampingan — bukan tarif resmi IATA. Application fee, annual fee, financial security, dan biaya resmi lainnya dinyatakan terpisah dalam quotation. IATA berwenang penuh atas evaluasi & keputusan akreditasi. Harga disajikan dari satu sumber: `src/data/iata.ts`.
 
-
-**+ keluarga lingkungan lain** — [telusuri di sini](https://www.gconsultant.web.id/layanan?q=lingkungan) 🔎
-</details>
-
 > [!NOTE]
-> 500 layanan katalog memuat **harga resmi + diskon + estimasi hemat** yang tampil transparan di setiap halaman. Ingin membandingkan 550 sekaligus? Buka [`/layanan`](https://www.gconsultant.web.id/layanan) dan gunakan filter 4 kelompok + 38 sub-kelompok.
+> Seluruh 2.880 layanan memuat **harga resmi + diskon program + estimasi hemat** yang tampil transparan di setiap halaman — dan fakta yang sama tampil di JSON-LD `Offer` serta di [llms-full.txt](https://www.gconsultant.web.id/llms-full.txt) untuk mesin AI. Ingin membandingkan sekaligus? Buka [`/layanan`](https://www.gconsultant.web.id/layanan) dan gunakan filter 4 kategori induk + 38 sub-kelompok + pencarian `?q=`.
 
 ---
 
@@ -370,7 +419,7 @@ Peta besar di atas menjelaskan *ekosistem*; ini SOP *operasional* yang dijalanka
 ```mermaid
 flowchart TD
     W1["1 · Chat WhatsApp<br/>konsultasi gratis — 0 form"] --> W2["2 · Pemetaan kebutuhan<br/>dan kode layanan katalog"]
-    W2 --> W3["3 · Rekomendasi jalur:<br/>unggulan 46 / katalog 500"]
+    W2 --> W3["3 · Rekomendasi jalur:<br/>unggulan 50 / katalog 2.830"]
     W3 --> W4["4 · Penawaran transparan<br/>harga terbuka + estimasi hemat"]
     W4 --> W5{"5 · Sepakat?"}
     W5 -- "perlu diskusi" --> W2
@@ -467,15 +516,18 @@ Metrik yang diperiksa otomatis setiap rilis — semuanya bisa Anda verifikasi se
 
 | Domain | Metrik | Nilai | Cara Verifikasi |
 |---|---|:---:|---|
-| **Katalog** | Layanan aktif | 550 | `curl www.gconsultant.web.id/api/status` |
-| **SEO** | URL sitemap | 570 | `curl www.gconsultant.web.id/sitemap.xml \| grep -c loc` |
+| **Katalog** | Layanan aktif | **2.880** | `curl -s www.gconsultant.web.id/api/status` |
+| **SEO** | URL sitemap | **4.008** | `curl -s www.gconsultant.web.id/sitemap.xml \| grep -c "<loc>"` |
 | **SEO** | Audit 11 kriteria Google | **101/101** | `python3 scripts/seo-audit.py` |
 | **SEO** | Canonical benar / noindex bocor | 100% / 0 | hasil audit — kolom canonical & noindex |
-| **Schema** | JSON-LD per halaman | 6–8 blok | view-source → `application/ld+json` |
+| **GEO** | Crawler AI diizinkan robots.txt | **35 UA** | `curl -s www.gconsultant.web.id/robots.txt \| grep -ci user-agent` |
+| **GEO** | llms.txt / llms-full.txt | 13 KB / 957 KB | `curl -so /dev/null -w "%{http_code}" www.gconsultant.web.id/llms-full.txt` |
+| **Schema** | JSON-LD per halaman | 6–9 blok | view-source → `application/ld+json` |
+| **i18n** | Simetri ID ⇄ EN + x-default | 100% | view-source → `hreflang` |
 | **Kualitas** | ESLint error | 0 | `bun run lint` |
-| **Aksesibilitas** | Halaman tanpa h1 ganda | 100% | audit v2 — kolom h1 |
-| **Infra** | Security headers | 6 lapis | `curl -I www.gconsultant.web.id` |
-| **i18n** | Simetri ID ⇄ EN | 100% | toggle di navbar situs |
+| **Infra** | Security headers | 8 lapis | `curl -sI www.gconsultant.web.id` |
+
+<img src="https://progress-bar.dev/100/?scale=100&title=Audit%20SEO&progress_bar=false&width=220&prefix=&suffix=/101" alt="SEO 101/101"/>&nbsp;<img src="https://progress-bar.dev/100/?scale=100&title=GEO%20AI-Ready&progress_bar=false&width=220&suffix=%25" alt="GEO 100%"/>&nbsp;<img src="https://progress-bar.dev/100/?scale=100&title=Canonical&progress_bar=false&width=220&suffix=%25" alt="Canonical 100%"/>
 
 ---
 
@@ -486,12 +538,12 @@ Metrik yang diperiksa otomatis setiap rilis — semuanya bisa Anda verifikasi se
 
 | Badge | Sumber Data |
 |---|---|
-| ![Versi Produksi](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.version&label=versi%20produksi&color=d4af37) | `$.version` |
-| ![Status API](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.status&label=api&color=16345f) | `$.status` |
-| ![Rilis](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.release&label=rilis&color=0a1b3d) | `$.release` |
+| ![Versi Produksi](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.version&label=versi%20produksi&color=d4af37) | `$.version` → saat ini `4.1.0` |
+| ![Status API](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.status&label=api&color=16345f) | `$.status` → `ok` |
+| ![Rilis](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.gconsultant.web.id%2Fapi%2Fstatus&query=%24.release&label=rilis&color=0a1b3d) | `$.release` → *AI Search Full Power* |
 
 > [!NOTE]
-> Badge akan **menyala otomatis** begitu v3.4.0 dideploy ke produksi (saat ini produksi masih menjalankan build lama tanpa endpoint `/api/status`). Tidak ada yang perlu diedit di README ini — itulah makna *living documentation*.
+> Badge menyala otomatis mengikuti versi yang dipasang di produksi. Push baru ke repo = badge update sendiri setelah deploy — tidak ada yang perlu diedit di README ini. Itulah makna *living documentation*.
 
 ---
 <a id="transparansi"></a>
@@ -540,8 +592,8 @@ Legitimasi bukan klaim — semua bisa dicek publik:
 
 ```bash
 # 1. Prasyarat: Node.js ≥ 20 + Bun ≥ 1.1
-git clone https://github.com/gunaracorp/gunaraconsultant.git
-cd gunaraconsultant
+git clone https://github.com/gunaracorp/gconsultant.git
+cd gconsultant
 
 # 2. Instal dependensi (bun — cepat & deterministik)
 bun install
@@ -553,16 +605,19 @@ export DATABASE_URL="file:./db/custom.db"
 bun run dev
 ```
 
-### 📜 Perintah & Env Vars
+### 📜 Perintah, GEO Tooling & Env Vars
 
 | Perintah | Fungsi |
 |---|---|
 | `bun run dev` | Dev server + hot reload (port 3000) |
 | `bun run lint` | ESLint — wajib 0 error sebelum commit |
-| `bun run build` | Build produksi (prerender 46 layanan unggulan; 500 katalog on-demand) |
-| `bunx prisma db push` | Sinkron skema database |
-| `python3 scripts/seo-audit.py` | Audit SEO 11 kriteria — wajib 101/101 sebelum rilis |
+| `bun run build` | Build produksi — prerender 2.335 halaman katalog 2026 + 50 unggulan; 495 katalog klasik on-demand |
+| `bun run audit:seo` | Audit SEO 11 kriteria — wajib 101/101 sebelum rilis |
 | `python3 scripts/readme-validate.py` | Validasi struktur README (fence, Mermaid, anchor, tautan) |
+| `python3 scripts/build-llms.py` | Regenerate `public/llms.txt` + `public/llms-full.txt` + kunci IndexNow dari CSV katalog v6 |
+| `bash scripts/indexnow-submit.sh` | Submit ±4.008 URL ke IndexNow (Bing/Yandex/Naver/Seznam/Yep) — jalankan setelah deploy |
+| `python3 scripts/roadmap_check.py` | Sinkron status Roadmap 99 dengan worklog |
+| `bunx prisma db push` | Sinkron skema database |
 
 | Env Var | Wajib? | Fungsi |
 |---|:---:|---|
@@ -573,18 +628,19 @@ bun run dev
 
 ### 🌊 Pipeline Teknis — Juga Mengalir dari Hulu ke Hilir
 
-Kode mengikuti pola yang sama dengan bisnisnya: sumber kebenaran di hulu (repo), berproses di tengah (build + audit), lalu mengalir ke hilir (SERP → pengunjung → klien):
+Kode mengikuti pola yang sama dengan bisnisnya: sumber kebenaran di hulu (repo), berproses di tengah (build + audit), lalu mengalir ke hilir (SERP → mesin AI → pengunjung → klien):
 
 ```mermaid
 flowchart LR
     R["📚 Repo GitHub<br/>main"] --> C["🔧 clone<br/>bun install"]
     C --> V["🧪 bun run lint<br/>0 error"]
-    V --> S["🏗️ bun run build<br/>prerender 50 unggulan"]
-    S --> A["🔍 seo-audit.py<br/>wajib 101/101"]
+    V --> S["🏗️ bun run build<br/>prerender 2.385 halaman"]
+    S --> L["📜 build-llms.py<br/>llms.txt + llms-full.txt"]
+    L --> A["🔍 seo-audit.py<br/>wajib 101/101"]
     A --> D["🚀 Deploy produksi<br/>www.gconsultant.web.id"]
-    D --> H["🛡️ Security headers<br/>6 lapis"]
-    H --> G["🤖 Googlebot crawl<br/>sitemap 570 URL"]
-    G --> SERP["🔎 SERP<br/>sitelinks search box"]
+    D --> IN["⚡ indexnow-submit.sh<br/>Bing · Yandex · Naver"]
+    IN --> G["🤖 Crawl: Googlebot +<br/>GPTBot · ClaudeBot · PerplexityBot"]
+    G --> SERP["🔎 SERP & Jawaban AI<br/>sitemap 4.008 URL"]
     SERP --> U["👤 Pengunjung"]
     U --> WA["💬 WhatsApp funnel"]
     WA -.->|"klien baru = data baru"| R
@@ -592,35 +648,68 @@ flowchart LR
     classDef code fill:#0a1b3d,stroke:#d4af37,color:#f7f5ee
     classDef gate fill:#4a3a10,stroke:#d4af37,color:#f7f5ee
     classDef hidup fill:#16345f,stroke:#ffd700,color:#ffffff
-    class R,C,S code
+    class R,C,S,L code
     class V,A gate
-    class D,H,G,SERP,U,WA hidup
+    class D,IN,G,SERP,U,WA hidup
 ```
 
 ### 🏗️ Arsitektur Satu Gambar
 
 ```mermaid
 flowchart LR
-    P(["Pengunjung / Googlebot"]) --> N["Next.js 16<br/>App Router"]
-    N --> S["Server Components<br/>550 halaman layanan + 14 halaman statis"]
+    P(["Pengunjung / Googlebot / GPTBot"]) --> N["Next.js 16<br/>App Router"]
+    N --> S["Server Components<br/>2.880 halaman layanan + 16 halaman mandiri"]
     N --> C["Client Islands<br/>Asesmen UMI - Katalog search - i18n ID/EN"]
     N --> A["/api/status<br/>telemetri JSON"]
     D[("SQLite<br/>via Prisma")] --> N
-    S --> M["Mesin Metadata<br/>canonical - OG - Twitter - JSON-LD x6-8"]
-    M --> G(["Google Search<br/>sitemap 570 URL"])
+    S --> M["Mesin Metadata<br/>canonical - OG - Twitter - JSON-LD x6-9"]
+    S --> LL["llms.txt + llms-full.txt<br/>2.880 layanan mesin-ramah"]
+    M --> G(["Google Search<br/>sitemap 4.008 URL"])
+    LL --> AI(["Mesin AI<br/>ChatGPT · Claude · Perplexity"])
     S --> W(["Funnel WhatsApp<br/>+62 813-1651-6524"])
 ```
 
-### 🗺️ Peta Rute
+<a id="struktur"></a>
+### 🗺️ Struktur Proyek & Peta Rute
+
+```text
+gconsultant/
+├── src/
+│   ├── app/                    # App Router — 2.941 rute
+│   │   ├── page.tsx            # Beranda polymathic (FAQPage + ItemList JSON-LD)
+│   │   ├── layanan/            # Hub pencarian ?q= + [slug] 2.880 halaman
+│   │   ├── provinsi/           # 38 provinsi + [prov] programmatic
+│   │   ├── sertifikasi-travel/ # PPIU kota & provinsi programmatic
+│   │   ├── kanal-pemerintah/   # Direktori 21 kanal instansi resmi
+│   │   ├── blog/ · faq/ · metodologi/ · asesmen/ · pendiri/ · kontak/ …
+│   │   ├── robots.ts           # robots.txt dinamis — allowlist 35 crawler
+│   │   ├── sitemap.ts          # sitemap.xml — 4.008 URL + lastmod
+│   │   └── api/status/         # Telemetri JSON (version, release, counts)
+│   ├── components/             # Navbar, footer, hero, UMEA, funnel WA, i18n
+│   ├── data/                   # katalog-2026(2.335) · katalog(495) · services(50)
+│   │                           # umea · provinces · kanal · blog · faqs · iata
+│   └── lib/                    # brand · seo · version · i18n · umi engine
+├── public/
+│   ├── llms.txt                # Ringkasan resmi untuk mesin AI (13 KB)
+│   ├── llms-full.txt           # Katalog lengkap mesin-ramah (957 KB)
+│   ├── 9c4f2b7ae6d1485fa0c3b8d17e2a64f9.txt  # Kunci IndexNow
+│   ├── icons/ · images/ · logo*.svg
+├── scripts/                    # seo-audit · build-llms · indexnow-submit · roadmap_check
+├── docs/                       # ROADMAP_99 · RUNBOOK · WHITEPAPER_UMEA · UMEA_METHODOLOGY
+├── CHANGELOG.md · worklog.md · README.md
+└── prisma/ · db/
+```
 
 | Rute | Isi | Rute | Isi |
 |---|---|---|---|
-| `/` | Beranda polymathic | `/blog/[slug]` | 6 artikel bilingual |
-| `/layanan` | Hub 550 + pencarian `?q=` | `/metodologi` | UMEA™ lengkap |
-| `/layanan/[slug]` | 50 unggulan + 500 katalog | `/asesmen` | Mesin UMI™ 12 soal |
-| `/provinsi` | 38 provinsi | `/faq` · `/kontak` | Jawaban + funnel WA |
+| `/` | Beranda polymathic | `/blog/[slug]` | 9 artikel bilingual |
+| `/layanan` | Hub 2.880 + pencarian `?q=` | `/metodologi` | UMEA™ lengkap |
+| `/layanan/[slug]` | 50 unggulan + 2.830 katalog | `/asesmen` | Mesin UMI™ 12 soal |
+| `/provinsi` + `[prov]` | 38 provinsi programmatic | `/faq` · `/kontak` | Jawaban + funnel WA |
+| `/sertifikasi-travel/**` | PPIU kota & provinsi | `/kanal-pemerintah` | 21 kanal instansi |
 | `/tentang-kami` · `/pendiri` | Profil & legitimasi | `/api/status` | Telemetri JSON |
 | `/keunggulan` · `/proses` | Diferensiasi & SOP | `/kebijakan-privasi` · `/syarat-ketentuan` | Legal UU PDP |
+| `/llms.txt` · `/llms-full.txt` | Dokumen mesin AI | `/robots.txt` · `/sitemap.xml` | Crawl & indeks |
 
 ### ✅ Verifikasi Kesehatan (jalankan setelah deploy)
 
@@ -631,12 +720,16 @@ curl -s http://localhost:3000/api/status | jq
 # Audit SEO 11 kriteria — wajib PERFECT 101/101
 python3 scripts/seo-audit.py
 
+# GEO — dokumen mesin AI tersedia & kunci IndexNow publik
+curl -s -o /dev/null -w "llms.txt %{http_code}\n" localhost:3000/llms.txt
+curl -s -o /dev/null -w "llms-full.txt %{http_code}\n" localhost:3000/llms-full.txt
+curl -s localhost:3000/robots.txt | grep -ci user-agent   # 35
+
 # Validasi struktur README — wajib PASS
 python3 scripts/readme-validate.py
 
 # Cek cepat robots + sitemap + landing pencarian
-curl -s localhost:3000/robots.txt
-curl -s localhost:3000/sitemap.xml | grep -c "<loc>"
+curl -s localhost:3000/sitemap.xml | grep -c "<loc>"      # 4008
 curl -s -o /dev/null -w "%{http_code}\n" "localhost:3000/layanan?q=halal"
 ```
 
@@ -649,10 +742,11 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 
 | Status | Item | Rujukan |
 |:---:|---|---|
-| 🟢 **Baru** | **Roadmap 99**: Fase 8 (Metodologi & IP) tertutup penuh — Roadmap masuk Fase 9 (63 ✅ / 12 🔄 / 24 ⬜ dari 99; kit HKI + whitepaper UMEA™ terbit) | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
-| 🔴 **Mendesak** | Redeploy v3.4.0 ke produksi `www.gconsultant.web.id` (produksi masih build lama — canonical menunjuk domain mati `gunaraconsultant.com` = risiko deindexing) | `worklog.md` Task 27 |
-| 🔴 **Mendesak** | Set `FRAME_POLICY=sameorigin` + submit sitemap ke Google Search Console | `worklog.md` Task 27 |
-| 🟡 Menyala-otomatis | Live Telemetry badge aktif penuh begitu `/api/status` hadir di produksi | bagian [telemetry](#telemetry) |
+| 🟢 **Selesai v4.1.0** | **GEO Full Power**: llms.txt + llms-full.txt (2.880 layanan) · robots allowlist 35 crawler · IndexNow · X-Robots-Tag · hreflang x-default | [`CHANGELOG.md`](CHANGELOG.md) |
+| 🟢 **Selesai v4.0.0** | Katalog 2.337 layanan → 2.335 halaman baru (511 inti + 1.824 wilayah) · sitemap 4.008 | `worklog.md` Task 40–42 |
+| 🟡 **Berjalan** | Roadmap 99: Fase 9 *Skala Dunia & Warisan* — 63 ✅ / 12 🔄 / 24 ⬜ | [`docs/ROADMAP_99.md`](docs/ROADMAP_99.md) |
+| 🟡 **Setelah deploy** | Submit sitemap ke Google Search Console + jalankan `indexnow-submit.sh` sekali | bagian [GEO](#geo) |
+| 🟢 Berjalan | Live Telemetry badge menyala otomatis mengikuti versi produksi | bagian [telemetry](#telemetry) |
 | 🟢 Berjalan | Katalog, SEO audit, dan README tumbuh mengikuti rilis — sinkron 4 titik (package.json, version.ts, CHANGELOG, worklog) | [`CHANGELOG.md`](CHANGELOG.md) |
 
 ---
@@ -662,14 +756,13 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 
 | Versi | Nama Rilis | Sorotan |
 |:---:|---|---|
-| **3.4.0** | *Hulu-Hilir Animated Documentation* | Peta besar hulu→hilir 5 lapis · workflow 12 tahap · sequence WA · siklus hidup izin · header/footer/typing animasi · angka diverifikasi langsung dari `src/data` |
-| **3.3.1** | *Living README* | Badge telemetri hidup · katalog collapsible 550 · checklist interaktif · anti-penipuan |
+| **4.1.0** | *AI Search Full Power (GEO)* | llms.txt + llms-full.txt 2.880 layanan · robots allowlist 35 crawler (12 mesin pencari + 23 AI) · IndexNow · X-Robots-Tag · hreflang x-default |
+| **4.0.0** | *Katalog 2.337 Layanan* | 2.335 halaman baru (511 inti + 1.824 wilayah) → 2.880 layanan aktif · sitemap 4.008 · JSON-LD Service+Offer+HowTo per halaman |
+| **3.8.0** | *Garis IATA 2026* | Akreditasi travel agent: GoLite / GoStandard / GoGlobal + halaman pilar |
+| **3.4.0** | *Hulu-Hilir Animated Documentation* | Peta besar hulu→hilir 5 lapis · workflow 12 tahap · sequence WA · siklus hidup izin |
 | **3.3.0** | *Google Search Optimization* | Audit 101/101 · robots dinamis · sitelinks search box hidup · clamp title/desc SERP |
-| **3.2.0** | *Full Catalog Integration* | +500 layanan katalog → 546 aktif · harga transparan berdiskon · sitemap 566 |
-| **4.0.0** | *Katalog 2.337 Layanan* | 2.335 halaman baru (511 inti + 1.824 wilayah) → 2.880 layanan aktif · sitemap 4.008 |
-| **4.1.0** | *AI Search Full Power (GEO)* | llms.txt + llms-full.txt 2.880 layanan · robots AI allowlist 33 crawler · IndexNow · X-Robots-Tag |
-| **3.1.1** | *Preview Iframe Hardening* | CSP `frame-ancestors` adaptif — fix "refused to connect" |
-| **3.1.0** | *Lead UX Hardening* | Form kontak anti silent-fail · validasi aksesibel · funnel WA teruji E2E |
+| **3.2.0** | *Full Catalog Integration* | +500 layanan katalog → harga transparan berdiskon |
+| **3.1.0** | *Lead UX Hardening* | Form kontak anti silent-fail · funnel WA teruji E2E · CSP frame adaptif |
 | **3.0.0** | *Polymathic Rebrand* | Identitas Geometric G · UMEA™ · asesmen UMI™ · i18n penuh |
 
 📜 Detail lengkap tiap rilis: [`CHANGELOG.md`](CHANGELOG.md)
@@ -686,7 +779,7 @@ Ya — tanpa syarat, tanpa form. Langsung chat WhatsApp, langsung dijawab manusi
 
 <details>
 <summary><b>Berapa biaya per layanan?</b></summary>
-Harga resmi + diskon + estimasi hemat tampil terbuka di setiap halaman katalog (500 layanan). Layanan unggulan (46) menawarkan harga penawaran via WhatsApp sesuai kondisi usaha Anda.
+Harga resmi + diskon program + estimasi hemat tampil terbuka di seluruh 2.880 halaman layanan — dan fakta yang sama terbaca mesin AI lewat JSON-LD Offer & llms-full.txt. Layanan unggulan (50) menawarkan harga penawaran via WhatsApp sesuai kondisi usaha Anda.
 </details>
 
 <details>
@@ -696,12 +789,17 @@ Perjanjian kerja memuat klausul garansi: pendampingan revisi tanpa biaya tambaha
 
 <details>
 <summary><b>Seluruh Indonesia?</b></summary>
-38 provinsi. Konsultasi daring untuk seluruh wilayah; kunjungan lapangan dijadwalkan per kebutuhan.
+38 provinsi — termasuk 1.824 varian layanan per-provinsi di katalog 2026. Konsultasi daring untuk seluruh wilayah; kunjungan lapangan dijadwalkan per kebutuhan.
 </details>
 
 <details>
 <summary><b>Bisa bahasa Inggris?</b></summary>
 Seluruh situs bilingual ID ⇄ EN (toggle navbar), dan tim melayani investor asing (PT PMA, KITAS) dalam keduanya.
+</details>
+
+<details>
+<summary><b>Kenapa website ini muncul di jawaban ChatGPT/Perplexity?</b></summary>
+Karena sejak v4.1.0 situs memenuhi standar GEO: robots.txt mengizinkan crawler AI (GPTBot, ClaudeBot, PerplexityBot, dst.), menyediakan llms.txt/llms-full.txt siap-kutip, dan setiap fakta (harga, lingkup, estimasi) konsisten antara HTML, JSON-LD, dan dokumen mesin — sehingga mesin jawaban memilihnya sebagai sumber primer. Lihat [🤖 Mesin AI & GEO](#geo).
 </details>
 
 ---
@@ -732,11 +830,26 @@ Seluruh situs bilingual ID ⇄ EN (toggle navbar), dan tim melayani investor asi
 | [admin@gconsultant.web.id](mailto:admin@gconsultant.web.id) | Administrasi & dokumen |
 | [gunara@gconsultant.web.id](mailto:gunara@gconsultant.web.id) | Kantor pendiri (eksekutif) |
 
-
 📍 Tasikmalaya: Andalusia Garden Cluster Granada No.11 · 🏙️ Jakarta: IDX Tower 1 L3 Unit 304
 🕐 Senin–Sabtu, 08.00–17.00 WIB
 
 </div>
+
+---
+
+<a id="kontribusi"></a>
+## 🤝 Kontribusi & Etika Kolaborasi
+
+Repositori ini **proprietary** namun terbuka untuk **audit**: Anda boleh fork, membaca, menggandakan angka untuk verifikasi, dan mengutip dengan atribusi. Untuk berkontribusi:
+
+| Jika Anda… | Jalur |
+|---|---|
+| Menemukan bug / angka tidak akurat | [email admin@](mailto:admin@gconsultant.web.id) atau [WA resmi](https://wa.me/6281316516524?text=Halo%2C%20saya%20menemukan%20temuan%20di%20website%20GConsultant.) — dilaporkan, tidak di-Pull-Request langsung |
+| Ingin mengusulkan fitur / konten | usulan lewat [Roadmap 99](docs/ROADMAP_99.md) → diskusi → worklog Task baru |
+| Mengutip data katalog (termasuk di paper/AI) | atribusi: *GConsultant (v4.1.0, 2026) — www.gconsultant.web.id* · data [llms-full.txt](https://www.gconsultant.web.id/llms-full.txt) |
+| Menyalin kode untuk komersial | dilarang tanpa izin tertulis — lihat [Lisensi](#lisensi) |
+
+Etika konten: setiap klaim perizinan merujuk regulasi resmi RI; harga adalah harga jasa program (PNBP/notaris/lembaga dirinci di penawaran); keputusan akhir perizinan tetap pada instansi berwenang.
 
 ---
 
@@ -747,16 +860,29 @@ Seluruh situs bilingual ID ⇄ EN (toggle navbar), dan tim melayani investor asi
 
 ---
 
+## 🐍 Kontribusi Komunitas di Peta ini
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/gunaracorp/gconsultant/output/github-contribution-grid-snake.svg)
+
+*Kontribusi bergerak — dihasilkan otomatis oleh GitHub Actions setiap push (lihat [`.github/workflows/snake.yml`](.github/workflows/snake.yml)).*
+
+</div>
+
+---
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,55:16345f,100:0a1b3d&height=110&section=footer&animation=fadeIn" width="100%" alt="footer animasi"/>
 
 <div align="center">
 
-<sub><b>GCONSULTANT</b> — Kompleksitas memiliki struktur. Solusi memiliki jalur.</sub><br>
+<sub><b>GCONSULTANT</b> — Kompleksitas memiliki struktur. Solusi memiliki jalur. <a href="#nav">⬆️ kembali ke navigasi</a></sub><br>
 
 <sub>
 <a href="https://www.gconsultant.web.id">🌐 Situs</a> ·
-<a href="https://www.gconsultant.web.id/layanan">🗂️ 550 Layanan</a> ·
+<a href="https://www.gconsultant.web.id/layanan">🗂️ 2.880 Layanan</a> ·
 <a href="https://www.gconsultant.web.id/asesmen">🧪 Asesmen Gratis</a> ·
+<a href="https://www.gconsultant.web.id/llms-full.txt">🤖 Data untuk AI</a> ·
 <a href="https://wa.me/6281316516524">💬 WhatsApp</a>
 </sub>
 

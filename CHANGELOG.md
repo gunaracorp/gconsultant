@@ -11,6 +11,7 @@ Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 - **Header `X-Robots-Tag`** global (`all, max-image-preview:large, max-snippet:-1, max-video-preview:-1`) di `next.config.ts` — snippet penuh & pratinjau gambar besar untuk semua mesin.
 
 ### Changed
+- **README rebuild internasional (52,7 KB, 891 baris)**: banner + typing SVG animasi, 11 diagram Mermaid (tambah GEO flowchart), 44 heading, badge telemetri hidup, katalog collapsible 2.880, seksi AI/GEO baru, struktur proyek, kontribusi, snake animation + workflow
 - **hreflang `x-default`** ditambahkan di seluruh tipe halaman (`pageMetadata` + `catalogMetadata` + `k2026Metadata`) — sinyal internasional lengkap untuk Google & mesin AI.
 - Versi 4.0.0 → 4.1.0 (version.ts, package.json, CHANGELOG, worklog; /api/status otomatis).
 
