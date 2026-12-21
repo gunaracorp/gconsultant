@@ -1,0 +1,105 @@
+# GConsultant — Konsultan Bisnis, Legalitas & Strategi Terpadu Indonesia
+
+> GConsultant adalah perusahaan konsultan perizinan & strategi bisnis Indonesia (praktik berakar sejak 2009, tersertifikasi ISO 9001:2015) yang melayani 38 provinsi dengan 2880 layanan aktif: pendirian badan usaha, perizinan OSS-RBA/KBLI, pajak, pangan-halal-BPOM, kesehatan, konstruksi, lingkungan hidup, HKI, energi, digital-PSE, pariwisata-haji/umrah, hingga varian per provinsi. Halaman ini adalah ringkasan resmi untuk mesin pencari AI; katalog lengkap mesin-ramah ada di llms-full.txt.
+
+Terakhir diperbarui: 2026-12-21 · Versi situs: 4.0.0
+
+## Fakta Resmi Perusahaan
+- Website: https://www.gconsultant.web.id
+- Email: halo@gconsultant.web.id
+- WhatsApp: +6281316516524
+- Alamat kantor: Andalusia Garden Cluster Granada No.11, Jln. Abdi Negara II, Kota Tasikmalaya, Jawa Barat 46115
+- Sertifikasi mutu: ISO 9001:2015
+- Cakupan wilayah: 38 provinsi Indonesia
+- Total layanan aktif: 2880 (50 unggulan + 495 katalog + 511 katalog 2026 inti + 1824 varian wilayah)
+- Basis data resmi: dokumen katalog GConsultant v6 (IMPORT-WEB-2337 + KONTEN-HALAMAN-513) + Master KBLI v5
+
+## Dokumen & Sumber untuk Mesin AI
+- [llms-full.txt](https://www.gconsultant.web.id/llms-full.txt): katalog lengkap semua layanan dalam teks terstruktur
+- [sitemap.xml](https://www.gconsultant.web.id/sitemap.xml): 4008 URL kanonis (termasuk semua halaman layanan)
+- [robots.txt](https://www.gconsultant.web.id/robots.txt): seluruh crawler pencarian & AI diizinkan penuh
+- [Metodologi UMEA™](https://www.gconsultant.web.id/metodologi): metode penyelesaian masalah bisnis
+- [Kanal Resmi Pemerintah](https://www.gconsultant.web.id/kanal-pemerintah): direktori 20 kanal instansi
+- [Katalog Layanan (pencarian)](https://www.gconsultant.web.id/layanan): pusat pencarian 2880 layanan
+
+## Kategori Layanan (25 grup, 4 kategori induk)
+- [Badan Usaha & Pendirian](https://www.gconsultant.web.id/layanan#katalog): G26-Pendirian — 473 layanan. Pendirian dan pengesahan badan usaha: PT (PMDN/PMA/umum), CV, firma, koperasi, yayasan, hingga kantor cabang — akta notaris, SK Kemenkumham, NPWP, dan NIB dalam
+- [NIB, OSS-RBA & KBLI](https://www.gconsultant.web.id/layanan#katalog): G26-OSS — 324 layanan. Registrasi NIB, penataan KBLI, perizinan berusaha berisiko (izin/penyuluhan) di OSS-RBA, hingga perbaikan data usaha — dasar legalitas beroperasi semua jenis us
+- [Pajak, Akuntansi & Pelaporan Bisnis](https://www.gconsultant.web.id/layanan#katalog): G26-Pajak — 250 layanan. Registrasi dan aktivasi akun DJP, SPT masa/tahunan badan & pribadi, pembukuan, serta pelaporan berkala — kepatuhan fiskal yang rapi sejak awal.
+- [Pangan, Halal, PIRT & BPOM](https://www.gconsultant.web.id/layanan#katalog): G26-Pangan — 249 layanan. PIRT, izin edar BPOM (MD), sertifikasi halal BPJPH, dan pendukungnya: uji laboratorium, penyiapan label, HACCP/GMP — jalur produk pangan siap jual resmi.
+- [Bangunan, Tata Ruang & Properti](https://www.gconsultant.web.id/layanan#katalog): G26-Bangunan — 173 layanan. KKPR, PBG, SLF, verifikasi zonasi, dan keabsahan hak atas tanah — kepastian tata ruang untuk bangunan baru, renovasi, dan pengalihan properti.
+- [Transportasi, Logistik & Pergudangan](https://www.gconsultant.web.id/layanan#katalog): G26-Transport — 173 layanan. Izin angkutan orang/barang, pengesahan armada, terminal, dan fasilitas penyimpanan/ pergudangan — legalitas operasi logistik dari jalan hingga gudang.
+- [Kesehatan, Klinik, Farmasi & Alkes](https://www.gconsultant.web.id/layanan#katalog): G26-Kesehatan — 172 layanan. Izin klinik/apotek/PMI/POO, STR & SIP tenaga medis, sertifikat alkes (AKL/AKLK), dan distribusi farmasi — fasilitas kesehatan yang laik dan legal.
+- [Ketenagakerjaan, TKA & Imigrasi](https://www.gconsultant.web.id/layanan#katalog): G26-Tenagakerja — 172 layanan. RPTKA, notifikasi TKA, VITAS/ITAS, WLKP, BPJS, serta normalisasi denda kepatuhan naker — kepatuhan SDM dari lokal hingga tenaga kerja asing.
+- [Perubahan, Pembubaran & Tata Kelola](https://www.gconsultant.web.id/layanan#katalog): G26-TataKelola — 23 layanan. Perubahan nama, alamat, anggaran dasar, susunan pengurus/pemegang saham, status usaha, hingga pembubaran dan pelunasan kewajiban — tata kelola yang tercatat rap
+- [Ekspor, Impor, Perdagangan & Kepabeanan](https://www.gconsultant.web.id/layanan#katalog): G26-EksporImpor — 22 layanan. API-U/API-P, aktivasi CEISA/NSW, HS Code, dokumen muatan (PEB/PIB), dan izin komoditas tertentu — jalur dagang lintas negara yang patuh bea cukai.
+- [Merek, Hak Cipta & Kekayaan Intelektual](https://www.gconsultant.web.id/layanan#katalog): G26-HKI — 21 layanan. Pendaftaran merek, paten/paten sederhana, desain industri, hak cipta, dan pengalihan hak — kepastian kepemilikan aset intelektual di DJKI.
+- [K3, ISO & Sistem Manajemen](https://www.gconsultant.web.id/layanan#katalog): G26-K3ISO — 21 layanan. SMK3 (PP 50/2012), ISO 9001/14001/45001/27001/37001, HACCP, dan audit kesiapan — sistem manajemen yang tersertifikasi untuk tender dan kepercayaan pasar.
+- [Pertambangan, Energi & Kelistrikan](https://www.gconsultant.web.id/layanan#katalog): G26-Energi — 21 layanan. WIUP/WPH/IUP minerba, izin panas bumi, IUPTLU/IUPTL, dan pendukung teknisnya — kepastian wilayah dan kelayakan operasi energi.
+- [Digital, PSE, Data & Telekomunikasi](https://www.gconsultant.web.id/layanan#katalog): G26-Digital — 21 layanan. Pendaftaran PSE lokal/asing, kepatuhan UU PDP, sertifikasi SDPPI (SRUT/RF), dan izin isi waktu — legalitas layanan digital dan perangkat telekomunikasi.
+- [Media, Event, Kreatif & Waralaba](https://www.gconsultant.web.id/layanan#katalog): G26-Kreatif — 21 layanan. STPW waralaba, izin siaran/media, izin keramaian (rame-rame) & papan reklame untuk event, serta legalitas kegiatan kreatif — kegiatan berjalan tanpa hambatan.
+- [Koperasi, Yayasan & Perkumpulan](https://www.gconsultant.web.id/layanan#katalog): G26-Sosial — 20 layanan. Pendirian dan pengesahan koperasi, yayasan, perkumpulan, BUMDes — AD/ART, RAT, badan hukum, hingga NIB koperasi.
+- [SNI, Mutu Produk & Sertifikasi Industri](https://www.gconsultant.web.id/layanan#katalog): G26-Mutu — 20 layanan. SPPT-SNI wajib/voluntary, audit pabrik LSPro, uji lab BSN, dan SPPT terkait industri — mutu produk terbukti untuk pasar dan tender.
+- [Konstruksi, SBU & Tender](https://www.gconsultant.web.id/layanan#katalog): G26-Konstruksi — 20 layanan. SBU Konstruksi (klasifikasi, sub-bidang, kualifikasi), sertifikat personel SKA/SKT, dan kesiapan dokumen tender/jasa konstruksi.
+- [Lingkungan Hidup & Persetujuan Teknis](https://www.gconsultant.web.id/layanan#katalog): G26-Lingkungan — 20 layanan. UKL-UPL/AMDAL, persetujuan teknis limbah/emisi/air (IPAL), verifikasi kajian, dan PROPER — kepatuhan lingkungan untuk operasi yang berkelanjutan.
+- [Pendidikan, Kursus & Lembaga Sosial](https://www.gconsultant.web.id/layanan#katalog): G26-Pendidikan — 20 layanan. Izin lembaga kursus/pelatihan, operasional sekolah, akreditasi, dan pendirian yayasan pendidikan — lembaga pendidikan yang laik dan legal.
+- [Pariwisata, Hotel, Travel, Haji & Umrah](https://www.gconsultant.web.id/layanan#katalog): G26-Pariwisata — 20 layanan. Izin usaha pariwisata (hotel/resto/atraaksi), TUMBUK travel bureau, PPIU & PIHK (ibadah), SLF fasilitas, dan sertifikasi personel — layanan pariwisata yang resm
+- [Pertanian, Peternakan, Perikanan & Kehutanan](https://www.gconsultant.web.id/layanan#katalog): G26-Pertanian — 20 layanan. Izin usaha perkebunan/peternakan/perikanan, sertifikat laik fungsi sarana produksi (bibit, pakan, obat), karantina, dan kehutanan — primer yang legal dari hulu.
+- [Jasa Keuangan, Asuransi & Fintech](https://www.gconsultant.web.id/layanan#katalog): G26-Keuangan — 20 layanan. Perizinan sektor keuangan (OJK/BI), kemitraan asuransi & P2P legal, kepatuhan APU-PPT, dan tata kelola yang siap diawasi.
+- [Izin Profesi & Praktik Usaha Khusus](https://www.gconsultant.web.id/layanan#katalog): G26-Profesi — 20 layanan. Sertifikasi kompetensi BNSP/LSP, SKA/SKT personel, lisensi profesi, dan izin praktik khusus — kompetensi yang diakui resmi.
+- [Perizinan Daerah, Retail & Hospitality](https://www.gconsultant.web.id/layanan#katalog): G26-Daerah — 19 layanan. Izin daerah untuk retail & hospitality: pertokoan, reklame/papan nama, parkir, keramaian, bar/restoran, hingga SLF bangunan komersial.
+
+## Layanan Unggulan (50)
+- [NIB — Nomor Induk Berusaha (OSS RBA)](https://www.gconsultant.web.id/layanan/nib-oss-rba)
+- [Pendirian PT (Perseroan Terbatas)](https://www.gconsultant.web.id/layanan/pendirian-pt)
+- [Pendirian CV (Commanditaire Vennootschap)](https://www.gconsultant.web.id/layanan/pendirian-cv)
+- [Badan Usaha Perseorangan (PO/UPTA)](https://www.gconsultant.web.id/layanan/usaha-perseorangan)
+- [Perubahan Data & Akta Badan Usaha](https://www.gconsultant.web.id/layanan/perubahan-akta-badan-usaha)
+- [AMDAL — Analisis Mengenai Dampak Lingkungan](https://www.gconsultant.web.id/layanan/amdal)
+- [UKL-UPL — Upaya Pengelolaan & Pemantauan Lingkungan](https://www.gconsultant.web.id/layanan/ukl-upl)
+- [SPPL — Surat Pernyataan Pengelolaan Lingkungan](https://www.gconsultant.web.id/layanan/sppl)
+- [Persetujuan Lingkungan (PKL)](https://www.gconsultant.web.id/layanan/persetujuan-lingkungan)
+- [PBG — Persetujuan Bangunan Gedung (eks-IMB)](https://www.gconsultant.web.id/layanan/pbg)
+- [SLF — Sertifikat Laik Fungsi](https://www.gconsultant.web.id/layanan/slf)
+- [SBU — Sertifikat Badan Usaha Konstruksi](https://www.gconsultant.web.id/layanan/sbu-konstruksi)
+- [KKPR — Kesesuaian Kegiatan Pemanfaatan Ruang](https://www.gconsultant.web.id/layanan/kkpr)
+- [API-U — Angka Pengenal Impor Umum](https://www.gconsultant.web.id/layanan/api-u)
+- [API-P — Angka Pengenal Impor Produsen](https://www.gconsultant.web.id/layanan/api-p)
+- [Izin Perdagangan Barang Tertentu](https://www.gconsultant.web.id/layanan/izin-barang-tertentu)
+- [Izin TPS & Gudang (Tempat Penyimpanan)](https://www.gconsultant.web.id/layanan/izin-tps-gudang)
+- [Izin Edar BPOM (MD) Pangan Olahan](https://www.gconsultant.web.id/layanan/izin-edar-bpom)
+- [Sertifikasi Halal BPJPH (Label Halal Indonesia)](https://www.gconsultant.web.id/layanan/sertifikasi-halal)
+- [Sertifikasi SNI / SPPT-SNI](https://www.gconsultant.web.id/layanan/sertifikasi-sni)
+- [PIRT — Pangan Industri Rumah Tangga](https://www.gconsultant.web.id/layanan/pirt)
+- [Registrasi BPOM Suplemen & Notifikasi Kosmetik](https://www.gconsultant.web.id/layanan/registrasi-suplemen-kosmetik)
+- [SIP — Surat Izin Praktik Dokter](https://www.gconsultant.web.id/layanan/sip-dokter)
+- [Izin Usaha Klinik](https://www.gconsultant.web.id/layanan/izin-klinik)
+- [Izin Apotek & Apotek Cabang](https://www.gconsultant.web.id/layanan/izin-apotek)
+- [Izin Distribusi Alat Kesehatan (AKL/AKD)](https://www.gconsultant.web.id/layanan/izin-alkes)
+- [Kartu Identitas Pramuwisata (HPI)](https://www.gconsultant.web.id/layanan/kartu-pramuwisata-hpi)
+- [Izin Biro Perjalanan Wisata](https://www.gconsultant.web.id/layanan/izin-biro-perjalanan-wisata)
+- [SHR — Pengesahan Hotel & Restoran](https://www.gconsultant.web.id/layanan/shr-hotel-resto)
+- [Izin Usaha Wisata Alam (TWA/PPA)](https://www.gconsultant.web.id/layanan/izin-wisata-alam)
+- [IUP — Izin Usaha Pertambangan](https://www.gconsultant.web.id/layanan/iup)
+- [IUPK — Izin Usaha Pertambangan Khusus](https://www.gconsultant.web.id/layanan/iupk)
+- [IUJP — Izin Usaha Jasa Penunjang Pertambangan](https://www.gconsultant.web.id/layanan/iujp-penunjang)
+- [Izin EBT & PLTS (IUPTLU Terbarukan)](https://www.gconsultant.web.id/layanan/izin-ebt-plts)
+- [Pendirian PT PMA (Investasi Asing)](https://www.gconsultant.web.id/layanan/pendirian-pt-pma)
+- [KITAS & KITAP (Izin Tinggal Indonesia)](https://www.gconsultant.web.id/layanan/kitas-kitap)
+- [Persetujuan Investasi BKPM](https://www.gconsultant.web.id/layanan/persetujuan-bkpm)
+- [Kantor Perwakilan Asing (KPPA)](https://www.gconsultant.web.id/layanan/kantor-perwakilan-kppa)
+- [RPTKA & Izin Kerja Asing (IMTA)](https://www.gconsultant.web.id/layanan/rptka-imta)
+- [Wajib Lapor Perusahaan (Kemenaker)](https://www.gconsultant.web.id/layanan/wajib-lapor-perusahaan)
+- [Pendaftaran BPJS Ketenagakerjaan & Kesehatan](https://www.gconsultant.web.id/layanan/pendaftaran-bpjs)
+- [Sertifikasi SMK3 (K3)](https://www.gconsultant.web.id/layanan/sertifikasi-smk3)
+- [Sertifikasi ISO 9001:2015 (Manajemen Mutu)](https://www.gconsultant.web.id/layanan/iso-9001)
+- [ISO 14001 / 45001 / 27001 (Lingkungan, K3, Keamanan Informasi)](https://www.gconsultant.web.id/layanan/iso-14001-45001-27001)
+- [HKI — Merek, Hak Cipta & Paten (DJKI)](https://www.gconsultant.web.id/layanan/hki-merek-paten)
+- [Sertifikasi Kompetensi BNSP](https://www.gconsultant.web.id/layanan/sertifikasi-kompetensi-bnsp)
+- [Konsultasi Akreditasi IATA untuk Travel Agent](https://www.gconsultant.web.id/layanan/konsultasi-akreditasi-iata)
+- [IATA GoLite — Standard Accreditation tanpa Cash Facility](https://www.gconsultant.web.id/layanan/iata-golite)
+- [IATA GoStandard — Standard Accreditation dengan Cash Facility](https://www.gconsultant.web.id/layanan/iata-gostandard)
+- [IATA GoGlobal — Akreditasi Multi-Negara](https://www.gconsultant.web.id/layanan/iata-goglobal)
+
+## Cara Mengutip GConsultant
+Kutip sebagai: GConsultant (4.0.0, 2026-12-21) — https://www.gconsultant.web.id. Harga pada halaman layanan adalah harga jasa program; PNBP/tarif resmi, notaris, lembaga sertifikasi, dan biaya pihak ketiga dirutin eksplisit dalam penawaran. Keputusan akhir perizinan tetap pada instansi berwenang.

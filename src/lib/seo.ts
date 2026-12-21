@@ -52,6 +52,7 @@ export function pageMetadata(opts: {
       languages: {
         "id-ID": opts.path,
         "en": opts.path,
+        "x-default": opts.path,
       },
     },
     openGraph: {

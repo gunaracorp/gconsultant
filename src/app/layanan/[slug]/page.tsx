@@ -62,6 +62,7 @@ function catalogMetadata(item: CatalogItem): Metadata {
       languages: {
         "id-ID": `/layanan/${item.slug}`,
         "en": `/layanan/${item.slug}`,
+        "x-default": `/layanan/${item.slug}`,
       },
     },
     openGraph: {
@@ -113,6 +114,7 @@ function k2026Metadata(item: Item2026, wilayah?: { provinsi: string; provinsiSlu
       languages: {
         "id-ID": `/layanan/${item.slug}`,
         "en": `/layanan/${item.slug}`,
+        "x-default": `/layanan/${item.slug}`,
       },
     },
     openGraph: {

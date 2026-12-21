@@ -667,6 +667,7 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 | **3.3.0** | *Google Search Optimization* | Audit 101/101 · robots dinamis · sitelinks search box hidup · clamp title/desc SERP |
 | **3.2.0** | *Full Catalog Integration* | +500 layanan katalog → 546 aktif · harga transparan berdiskon · sitemap 566 |
 | **4.0.0** | *Katalog 2.337 Layanan* | 2.335 halaman baru (511 inti + 1.824 wilayah) → 2.880 layanan aktif · sitemap 4.008 |
+| **4.1.0** | *AI Search Full Power (GEO)* | llms.txt + llms-full.txt 2.880 layanan · robots AI allowlist 33 crawler · IndexNow · X-Robots-Tag |
 | **3.1.1** | *Preview Iframe Hardening* | CSP `frame-ancestors` adaptif — fix "refused to connect" |
 | **3.1.0** | *Lead UX Hardening* | Form kontak anti silent-fail · validasi aksesibel · funnel WA teruji E2E |
 | **3.0.0** | *Polymathic Rebrand* | Identitas Geometric G · UMEA™ · asesmen UMI™ · i18n penuh |

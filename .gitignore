@@ -66,3 +66,5 @@ server.log
 
 # SQLite lokal Prisma (tidak untuk GitHub)
 prisma/dev.db
+__pycache__/
+*.pyc

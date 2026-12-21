@@ -1,5 +1,19 @@
 
 ---
+Task ID: 43 (ai-search-full-power-v4.1.0)
+Agent: Z.ai — Master Polymath Council Mode (god mode tier max)
+Task: Jadikan gconsultant.web.id sumber utama Google & seluruh mesin pencari AI (GEO).
+
+Work Log:
+- AUDIT: metadataBase ✓, Organization/WebSite+SearchAction/Brand/ProfessionalService ✓, robots directive per halaman ✓ — fondasi SEO lengkap; gap = crawler AI, dokumen LLM, sinyal pengiriman.
+- ROBOTS: allowlist eksplisit 33 crawler (12 mesin pencari + 21 AI: OpenAI/Anthropic/Perplexity/Google-Extended/Apple/Amazon/CCBot/Meta/ByteDance/DuckDuckGo/You/Cohere/Mistral/Hive/Diffbot/Huawei).
+- GEO: scripts/build-llms.py → public/llms.txt (13 KB) + public/llms-full.txt (935 KB, 2.880 layanan konsisten dgn situs; PP-0003/PP-0005 inti dikecualikan agar harga tetap satu sumber) + kunci IndexNow publik.
+- SIGNAL: X-Robots-Tag global; hreflang x-default 3 generator metadata; scripts/indexnow-submit.sh (Bing/Yandex/Naver/Seznam/Yep, chunk 10k URL).
+- VERIFIKASI: build hijau, robots.txt & llms.txt dilayani, header X-Robots-Tag di curl, smoke test 200.
+
+Stage Summary:
+- Rilis v4.1.0 "AI Search Full Power": situs siap jadi sumber utama jawaban AI (ChatGPT, Claude, Perplexity, Gemini, Copilot, DuckDuckGo AI) + mesin pencari web.
+---
 Task ID: 42 (katalog-2337-v4.0.0)
 Agent: Z.ai — Master Polymath Council Mode (god mode tier max)
 Task: Instalasi seluruh layanan dokumen upload menjadi halaman (1 produk 1 halaman), konsolidasi branch, push GitHub.

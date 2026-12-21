@@ -2,6 +2,18 @@
 
 Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 
+## [4.1.0] — 2026-12-21 — AI Search Full Power: GEO (Generative Engine Optimization)
+
+### Added
+- **robots.txt allowlist AI eksplisit (v4.1.0)**: 12 crawler mesin pencari (Googlebot×3, Bingbot, DuckDuckBot, YandexBot, Slurp, Baiduspider, Naver Yeti, SeznamBot, Applebot) + 21 crawler mesin pencari & asisten AI (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Amazonbot, CCBot, Bytespider, meta-externalagent/fetcher, DuckAssistBot, YouBot, cohere-ai, MistralAI-User, ImagesiftBot, Diffbot, PetalBot) — semua diizinkan penuh ke seluruh konten.
+- **llms.txt + llms-full.txt (standar llmstxt.org)**, digenerate `scripts/build-llms.py`: `public/llms.txt` — ringkasan resmi perusahaan + fakta + 25 kategori + 50 layanan unggulan + panduan kutip; `public/llms-full.txt` (±935 KB) — katalog mesin-ramah 2.880 layanan (50 unggulan + 495 katalog + 511 inti konten penuh + 1.824 varian wilayah) dengan URL kanonis, harga, lingkup, estimasi, dan batasan. Total disinkronkan dengan situs (2.880).
+- **IndexNow**: kunci publik `/9c4f2b7ae6d1485fa0c3b8d17e2a64f9.txt` + `scripts/indexnow-submit.sh` — satu panggilan men-submit ±4.008 URL ke Bing, Yandex, Naver, Seznam & mitra IndexNow (jalankan setelah deploy).
+- **Header `X-Robots-Tag`** global (`all, max-image-preview:large, max-snippet:-1, max-video-preview:-1`) di `next.config.ts` — snippet penuh & pratinjau gambar besar untuk semua mesin.
+
+### Changed
+- **hreflang `x-default`** ditambahkan di seluruh tipe halaman (`pageMetadata` + `catalogMetadata` + `k2026Metadata`) — sinyal internasional lengkap untuk Google & mesin AI.
+- Versi 4.0.0 → 4.1.0 (version.ts, package.json, CHANGELOG, worklog; /api/status otomatis).
+
 ## [4.0.0] — 2026-12-21 — Katalog 2.337 Layanan: 2.335 Halaman Baru (1 Produk 1 Halaman)
 
 ### Added
