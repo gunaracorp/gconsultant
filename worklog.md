@@ -17,7 +17,7 @@ Work Log:
       → 102 HIGH "canonical salah" = false positive + URL sampel kacau → SITE di-update ke
       www.gconsultant.web.id (sinkron BRAND.siteUrl). Lokal: PERFECT 101/101, HIGH=0.
   CI juga di-harden: server-wait wajib lulus (fail-fast bila server tidak naik).
-  Temuan nyata pertama CI: audit ternyata sudah lama salah sasaran domain — inilah nilai #72.
+  Temuan nyata pertama CI: audit ternyata sudah lama salah sasaran domain — inilah nilai #72. Run hijau pertama: 50891252494 (gate lulus: PERFECT 100% + 0 HIGH).
 - VERIFIKASI: roadmap_check.py OK (99/99; 64/13/22) · readme-validate.py PASS (892 baris) · audit lokal 101/101 HIGH=0.
 
 Stage Summary:

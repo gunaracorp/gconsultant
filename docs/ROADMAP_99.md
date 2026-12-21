@@ -133,7 +133,7 @@ Sumber bukti: `worklog.md` (Task 24–41) · `CHANGELOG.md` · commit git · `do
 | 69 | Cross-linking pilar ↔ provinsi ↔ kota | ✅ | T38 |
 | 70 | Template WhatsApp siap-klik di seluruh CTA | ✅ | T26·T28 |
 | 71 | Routing email per departemen (sales/cs/finance) | ✅ | T35 |
-| 72 | Audit SEO rutin otomatis (pipeline `seo-audit.py`) | ✅ | T45 — CI `.github/workflows/seo-audit.yml`: build → server → audit → gate PERFECT 100% + 0 HIGH; trigger push + mingguan |
+| 72 | Audit SEO rutin otomatis (pipeline `seo-audit.py`) | ✅ | T45/T45-b — CI `.github/workflows/seo-audit.yml`: build → server → audit → gate PERFECT 100% + 0 HIGH; push + mingguan; **run hijau pertama: 50891252494** (fix: path output repo-relative + SITE kanonis aktif) |
 | 73 | AI Copilot konsultasi (SDK z-ai terpasang) | 🔄 | blueprint Strategi III |
 | 74 | Replikasi cetak biru vertikal (pola IATA → vertikal lain) | 🔄 | blueprint Strategi III |
 | 75 | Jaringan mitra 38 provinsi | ⬜ | blueprint Gerbang 5 |
