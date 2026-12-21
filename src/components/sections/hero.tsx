@@ -16,7 +16,7 @@ export function Hero() {
   const { t } = useLang();
 
   const stats = [
-    { value: 500, suffix: "+", label: t("heroStat1") },
+    { value: 2800, suffix: "+", label: t("heroStat1") },
     { value: 38, suffix: "", label: t("heroStat2") },
     { value: 15, suffix: "+", label: t("heroStat3") },
     { value: 98, suffix: "%", label: t("heroStat4") },

@@ -7,6 +7,6 @@
  *   4. worklog.md
  * Badge footer & endpoint /api/status mengikuti file ini secara otomatis.
  */
-export const VERSI = "3.12.1";
-export const NAMA_RILIS = "GCONSULTANT PROMO KHUSUS 2026 — IATA GoLite Paket Lengkap Rp12 Jt (Katalog Rp25 Jt)";
-export const TANGGAL_RILIS = "2026-11-20";
+export const VERSI = "4.0.0";
+export const NAMA_RILIS = "GCONSULTANT KATALOG 2.337 LAYANAN — 2.335 Halaman Baru (511 Inti + 1.824 Wilayah) dari Dokumen Katalog v6";
+export const TANGGAL_RILIS = "2026-12-21";

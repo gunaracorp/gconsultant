@@ -17,7 +17,7 @@ export const metadata: Metadata = pageMetadata({
     "jasa perizinan usaha",
     "katalog layanan perizinan",
     "552 layanan perizinan",
-    "500 layanan perizinan",
+    "2.880 layanan perizinan",
     "biaya perizinan usaha",
     "jasa legalitas perusahaan",
     "NIB OSS RBA",

@@ -16,7 +16,7 @@
 
 [![552 Layanan](https://img.shields.io/badge/layanan-552_aktif-d4af37)](#katalog)
 [![38 Provinsi](https://img.shields.io/badge/jangkauan-38_provinsi-d4af37)](https://www.gconsultant.web.id/provinsi)
-[![1680 URL SEO](https://img.shields.io/badge/sitemap-1680_URL_indexable-d4af37)](https://www.gconsultant.web.id/sitemap.xml)
+[![1680 URL SEO](https://img.shields.io/badge/sitemap-4008_URL_indexable-d4af37)](https://www.gconsultant.web.id/sitemap.xml)
 [![Audit SEO 101/101](https://img.shields.io/badge/audit_SEO-101%2F101_perfect-16345f)](#dashboard)
 
 <a href="https://wa.me/6281316516524?text=Halo%20GConsultant%2C%20saya%20ingin%20konsultasi%20gratis."><img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&bgcolor=0a1b3d&color=d4af37&data=https%3A%2F%2Fwa.me%2F6281316516524" alt="QR WhatsApp GConsultant" width="110"/></a>
@@ -69,7 +69,7 @@ The official **GConsultant** website — rooted in **Mic Kinsey consulting pract
 | **8** | Band kematangan UMI™ (skor 0–100) | [`/asesmen`](https://www.gconsultant.web.id/asesmen) |
 | **12 → 0–100** | Soal asesmen → skor + rekomendasi paket | [`/asesmen`](https://www.gconsultant.web.id/asesmen) |
 | **6 / 8** | Artikel blog bilingual / FAQ | [`/blog`](https://www.gconsultant.web.id/blog) · [`/faq`](https://www.gconsultant.web.id/faq) |
-| **570** | URL terindeks sitemap (audit 101/101 perfect) | [`/sitemap.xml`](https://www.gconsultant.web.id/sitemap.xml) |
+| **4.008** | URL terindeks sitemap (v4.0.0 — katalog 2.337 layanan) | [`/sitemap.xml`](https://www.gconsultant.web.id/sitemap.xml) |
 | **0** | Form yang wajib diisi sebelum bicara ke manusia | coba sendiri → [WA](https://wa.me/6281316516524?text=Halo%20GConsultant%2C%20saya%20ingin%20konsultasi%20gratis.) |
 
 ---
@@ -666,6 +666,7 @@ Berdasarkan catatan kerja yang terdokumentasi di repo ini — bukan janji kosong
 | **3.3.1** | *Living README* | Badge telemetri hidup · katalog collapsible 550 · checklist interaktif · anti-penipuan |
 | **3.3.0** | *Google Search Optimization* | Audit 101/101 · robots dinamis · sitelinks search box hidup · clamp title/desc SERP |
 | **3.2.0** | *Full Catalog Integration* | +500 layanan katalog → 546 aktif · harga transparan berdiskon · sitemap 566 |
+| **4.0.0** | *Katalog 2.337 Layanan* | 2.335 halaman baru (511 inti + 1.824 wilayah) → 2.880 layanan aktif · sitemap 4.008 |
 | **3.1.1** | *Preview Iframe Hardening* | CSP `frame-ancestors` adaptif — fix "refused to connect" |
 | **3.1.0** | *Lead UX Hardening* | Form kontak anti silent-fail · validasi aksesibel · funnel WA teruji E2E |
 | **3.0.0** | *Polymathic Rebrand* | Identitas Geometric G · UMEA™ · asesmen UMI™ · i18n penuh |

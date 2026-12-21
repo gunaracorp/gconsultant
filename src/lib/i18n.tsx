@@ -108,7 +108,7 @@ const UI_ID = {
   heroTitle1: "Kompleksitas memiliki struktur.",
   heroTitleGold: "Solusi memiliki jalur.",
   heroSub:
-    "GConsultant menyatukan strategi, sistem bisnis, dan teknologi untuk mengubah tantangan kompleks menjadi solusi yang jelas, praktis, dan terukur — dari 500+ perizinan & legalitas usaha hingga arsitektur sistem bisnis UMEA™ di 38 provinsi Indonesia.",
+    "GConsultant menyatukan strategi, sistem bisnis, dan teknologi untuk mengubah tantangan kompleks menjadi solusi yang jelas, praktis, dan terukur — dari 2.800+ perizinan & legalitas usaha hingga arsitektur sistem bisnis UMEA™ di 38 provinsi Indonesia.",
   heroCta1: "Jelajahi Pendekatan Kami",
   heroCta2: "Konsultasi Gratis via WhatsApp",
   // Approach strip (DIAGNOSE / ARCHITECT / EXECUTE)
@@ -153,7 +153,7 @@ const UI_ID = {
     "Setiap dokumen diterbitkan lewat jalur resmi pemerintah — OSS RBA, Kemenkumham, BPOM, BSN, BPJPH. Tanpa jalan pintas berisiko.",
   why3: "Jangkauan Lintas Sektor",
   why3d:
-    "500+ jenis perizinan lintas sektor: usaha, lingkungan, konstruksi, pangan, kesehatan, pariwisata, pertambangan, hingga investasi asing.",
+    "2.800+ jenis perizinan lintas sektor: usaha, lingkungan, konstruksi, pangan, kesehatan, pariwisata, pertambangan, hingga investasi asing.",
   why4: "38 Provinsi Indonesia",
   why4d:
     "Jaringan ahli daerah di seluruh 38 provinsi — dari Aceh sampai Papua Pegunungan, termasuk provinsi pemekaran baru.",
@@ -165,7 +165,7 @@ const UI_ID = {
     "Kontrak jelas, progres terpantau, dan garansi proses ulang tanpa biaya tambahan bila penolakan bukan karena dokumen klien.",
   // Services
   svcKicker: "Katalog Layanan",
-  svcTitle: "500+ Perizinan, Satu Pintu",
+  svcTitle: "2.800+ Perizinan, Satu Pintu",
   svcSub:
     "Telusuri katalog layanan kami. Setiap layanan memiliki halaman detail lengkap: manfaat, persyaratan, proses, estimasi biaya, dan FAQ.",
   svcSearch: "Cari layanan… mis. NIB, BPOM, SNI, PMA",
@@ -294,7 +294,7 @@ const UI_ID = {
   conSentBtn: "WhatsApp Terbuka",
   // Footer
   footDesc:
-    "GConsultant — The Polymathic Problem Solver. Menyatukan ilmu, menata kompleksitas, mewujudkan solusi: 500+ perizinan & legalitas usaha, arsitektur sistem bisnis UMEA™, ISO 9001:2015, melayani 38 provinsi Indonesia.",
+    "GConsultant — The Polymathic Problem Solver. Menyatukan ilmu, menata kompleksitas, mewujudkan solusi: 2.800+ perizinan & legalitas usaha, arsitektur sistem bisnis UMEA™, ISO 9001:2015, melayani 38 provinsi Indonesia.",
   footServices: "Layanan Populer",
   footCategories: "Kategori",
   footContact: "Kontak",
@@ -344,7 +344,7 @@ const UI_ID = {
   pgLayananTitle: "552 Layanan Perizinan & Legalitas Usaha",
   pgLayananSub:
     "Dari NIB hingga AMDAL — 552 layanan dalam katalog terpadu: 50 halaman panduan penuh + 502 layanan katalog berharga transparan. Satu pintu, tersertifikasi ISO 9001:2015.",
-  // Katalog lengkap (500 layanan)
+  // Katalog lengkap (2.827 entri — katalog lama + Katalog 2026)
   katKicker: "Katalog Lengkap",
   katTitle: "552 Layanan, Harga Transparan",
   katSub: "Jelajahi katalog terpadu 552 layanan perizinan & legalitas — lengkap dengan harga, diskon aktif, dan estimasi hemat langsung di halaman detail.",
@@ -390,7 +390,7 @@ const UI_ID = {
   pgAboutKicker: "Profil Perusahaan",
   pgAboutTitle: "Tentang GConsultant",
   pgAboutSub:
-    "Perusahaan konsultan perizinan Indonesia dengan akar praktik konsultan ternama dunia sejak 2009 — kini melayani 38 provinsi dengan 500+ jenis perizinan dan sistem mutu ISO 9001:2015.",
+    "Perusahaan konsultan perizinan Indonesia dengan akar praktik konsultan ternama dunia sejak 2009 — kini melayani 38 provinsi dengan 2.800+ jenis perizinan dan sistem mutu ISO 9001:2015.",
   aboutStoryKicker: "Cerita Kami",
   aboutStoryTitle: "Dari Meja Konsultan Dunia Menuju 38 Provinsi Indonesia",
   aboutP1:
@@ -404,7 +404,7 @@ const UI_ID = {
     "Menjadi rumah pertama yang terpikir oleh setiap pelaku usaha ketika berbicara tentang legalitas dan strategi bisnis.",
   aboutMissionKicker: "Misi",
   aboutMission1:
-    "Menyediakan 500+ jenis perizinan dalam satu pintu layanan dengan standar mutu internasional.",
+    "Menyediakan 2.800+ jenis perizinan dalam satu pintu layanan dengan standar mutu internasional.",
   aboutMission2:
     "Menjaga integritas 100%: seluruh proses melalui jalur resmi pemerintah, tanpa jalan pintas.",
   aboutMission3:
@@ -657,7 +657,7 @@ const UI_EN: Record<UIKey, string> = {
   heroTitle1: "Complexity has a structure.",
   heroTitleGold: "Solutions have a path.",
   heroSub:
-    "GConsultant connects strategy, business systems and technology to turn complex challenges into clear, practical and measurable solutions — from 500+ licensing & legalization services to UMEA™ business systems architecture across 38 provinces of Indonesia.",
+    "GConsultant connects strategy, business systems and technology to turn complex challenges into clear, practical and measurable solutions — from 2,800+ licensing & legalization services to UMEA™ business systems architecture across 38 provinces of Indonesia.",
   heroCta1: "Explore Our Approach",
   heroCta2: "Free Consultation via WhatsApp",
   // Approach strip (DIAGNOSE / ARCHITECT / EXECUTE)
@@ -699,7 +699,7 @@ const UI_EN: Record<UIKey, string> = {
     "Every document is issued through official government channels — OSS RBA, Kemenkumham, BPOM, BSN, BPJPH. No risky shortcuts.",
   why3: "Cross-Sector Reach",
   why3d:
-    "500+ license types across sectors: business, environment, construction, food, health, tourism, mining, and foreign investment.",
+    "2,800+ license types across sectors: business, environment, construction, food, health, tourism, mining, and foreign investment.",
   why4: "38 Provinces of Indonesia",
   why4d:
     "Local expert network across all 38 provinces — from Aceh to Papua Pegunungan, including the newest split provinces.",
@@ -710,7 +710,7 @@ const UI_EN: Record<UIKey, string> = {
   why6d:
     "Clear contracts, monitored progress, and a free reprocessing guarantee if rejection is not caused by client documents.",
   svcKicker: "Service Catalog",
-  svcTitle: "500+ Licenses, One Door",
+  svcTitle: "2,800+ Licenses, One Door",
   svcSub:
     "Browse our catalog. Every service has a fully SEO-optimized detail page: benefits, requirements, process, estimated cost, and FAQ.",
   svcSearch: "Search services… e.g. NIB, BPOM, SNI, PMA",
@@ -831,7 +831,7 @@ const UI_EN: Record<UIKey, string> = {
   conSuccess: "WhatsApp opened in a new tab — we await your message!",
   conSentBtn: "WhatsApp Opened",
   footDesc:
-    "GConsultant — The Polymathic Problem Solver. Uniting knowledge, structuring complexity, delivering solutions: 500+ licensing & legalization services, UMEA™ business systems architecture, ISO 9001:2015, serving 38 provinces of Indonesia.",
+    "GConsultant — The Polymathic Problem Solver. Uniting knowledge, structuring complexity, delivering solutions: 2,800+ licensing & legalization services, UMEA™ business systems architecture, ISO 9001:2015, serving 38 provinces of Indonesia.",
   footServices: "Popular Services",
   footCategories: "Categories",
   footContact: "Contact",
@@ -926,7 +926,7 @@ const UI_EN: Record<UIKey, string> = {
   pgAboutKicker: "Company Profile",
   pgAboutTitle: "About GConsultant",
   pgAboutSub:
-    "An Indonesian licensing consultancy rooted in world-renowned consulting practice since 2009 — now serving 38 provinces with 500+ license types and an ISO 9001:2015 quality system.",
+    "An Indonesian licensing consultancy rooted in world-renowned consulting practice since 2009 — now serving 38 provinces with 2,800+ license types and an ISO 9001:2015 quality system.",
   aboutStoryKicker: "Our Story",
   aboutStoryTitle: "From the Desks of a World-Class Consultancy to All 38 Provinces",
   aboutP1:
@@ -940,7 +940,7 @@ const UI_EN: Record<UIKey, string> = {
     "To become the first home every entrepreneur thinks of when it comes to business legality and strategy.",
   aboutMissionKicker: "Mission",
   aboutMission1:
-    "Provide 500+ license types in one service door with international quality standards.",
+    "Provide 2,800+ license types in one service door with international quality standards.",
   aboutMission2:
     "Maintain 100% integrity: every process through official government channels, no shortcuts.",
   aboutMission3:

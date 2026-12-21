@@ -1,6 +1,11 @@
 import type { MetadataRoute } from "next";
 import { BRAND } from "@/lib/brand";
-import { SERVICES, KATALOG } from "@/data/services";
+import {
+  SERVICES,
+  KATALOG,
+  KATALOG2026,
+  WILAYAH2026,
+} from "@/data/services";
 import { POSTS } from "@/data/blog";
 import { KOTA_WILAYAH, PROVINSI_WILAYAH } from "@/data/wilayah";
 import { LAYANAN_PROGRAMMATIC } from "@/data/layanan-programmatic";
@@ -62,6 +67,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // Katalog 2026 (v4.0.0): 511 inti + 1.824 varian wilayah = 2.335 halaman.
+  const k2026Pages: MetadataRoute.Sitemap = [
+    ...KATALOG2026.map((k) => ({
+      url: `${BRAND.siteUrl}/layanan/${k.slug}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.75,
+    })),
+    ...WILAYAH2026.map((k) => ({
+      url: `${BRAND.siteUrl}/layanan/${k.slug}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.6,
+    })),
+  ];
+
   // Halaman programmatic SEO v3.12.0: Izin PPIU & PIHK per kota/kabupaten (514)
   // dan per provinsi (38) — dua layanan = 1.104 halaman dinamis.
   const programmaticPages: MetadataRoute.Sitemap = (["ppiu", "pihk"] as const).flatMap((key) => {
@@ -82,5 +103,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
   });
 
-  return [...staticPages, ...blogPages, ...servicePages, ...catalogPages, ...programmaticPages];
+  return [...staticPages, ...blogPages, ...servicePages, ...catalogPages, ...k2026Pages, ...programmaticPages];
 }

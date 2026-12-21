@@ -7,13 +7,20 @@ import { Input } from "@/components/ui/input";
 import { SectionHeading, Reveal } from "@/components/animations";
 import { useLang } from "@/lib/i18n";
 import { KATALOG_LITE, type CatalogLite } from "@/data/katalog-lite";
+import { LITE26 } from "@/data/katalog-2026-lite";
 import { KAT4, SUB_ALL } from "@/data/katalog-meta";
+import { GROUPS26 } from "@/data/katalog-2026-meta";
 import { formatRp } from "@/data/services";
 
 const PAGE = 24;
 
+/** Indeks pencarian gabungan: katalog lama (500) + Katalog 2026 (2.337). */
+const ALL_LITE: CatalogLite[] = [...KATALOG_LITE, ...LITE26];
+/** Meta sub-kategori gabungan untuk label chip (38 lama + 25 grup G26). */
+const META_ALL = [...SUB_ALL, ...GROUPS26];
+
 /**
- * Katalog Lengkap — 500 layanan (v3.2.0).
+ * Katalog Lengkap — 2.827 entri (katalog lama + Katalog 2026 v4.0.0).
  * Pencarian instan (nama/kode/sub), filter 4 kategori + chip sub,
  * paginasi tambah-beransur agar DOM tetap ramping.
  */
@@ -43,9 +50,9 @@ export function KatalogLengkap() {
     () =>
       cat === "all"
         ? []
-        : KATALOG_LITE.reduce<{ kode: string; nama: string }[]>((acc, k) => {
+        : ALL_LITE.reduce<{ kode: string; nama: string }[]>((acc, k) => {
             if (k.catCode === cat && !acc.some((a) => a.kode === k.subCode)) {
-              const meta = SUB_ALL.find((s) => s.kode === k.subCode);
+              const meta = META_ALL.find((s) => s.kode === k.subCode);
               acc.push({ kode: k.subCode, nama: meta ? (lang === "id" ? meta.nameId : meta.nameEn) : k.subCode });
             }
             return acc;
@@ -55,7 +62,7 @@ export function KatalogLengkap() {
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase().replace(/\s+/g, " ");
-    return KATALOG_LITE.filter((k) => {
+    return ALL_LITE.filter((k) => {
       if (cat !== "all" && k.catCode !== cat) return false;
       if (sub !== "all" && k.subCode !== sub) return false;
       if (!needle) return true;
@@ -80,7 +87,7 @@ export function KatalogLengkap() {
     <section
       id="katalog"
       className="relative overflow-hidden bg-background py-20 sm:py-24"
-      aria-label="Katalog lengkap 500 layanan"
+      aria-label="Katalog lengkap 2.827 entri katalog layanan"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading kicker={t("katKicker")} title={t("katTitle")} sub={t("katSub")} />
@@ -116,7 +123,7 @@ export function KatalogLengkap() {
                   : "border-border bg-card text-muted-foreground hover:border-gold/50 hover:text-gold"
               }`}
             >
-              {t("katAll")} ({KATALOG_LITE.length})
+              {t("katAll")} ({ALL_LITE.length})
             </button>
             {KAT4.map((c) => (
               <button
@@ -131,7 +138,7 @@ export function KatalogLengkap() {
                 }`}
               >
                 {lang === "id" ? c.nameId : c.nameEn} (
-                {KATALOG_LITE.filter((k) => k.catCode === c.kode).length})
+                {ALL_LITE.filter((k) => k.catCode === c.kode).length})
               </button>
             ))}
           </div>

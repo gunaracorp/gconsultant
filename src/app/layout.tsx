@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: `%s | ${BRAND.name}`,
   },
   description: clampDesc(
-    "GConsultant — The Polymathic Problem Solver. Menyatukan ilmu, menata kompleksitas, mewujudkan solusi: 500+ perizinan & legalitas usaha, arsitektur sistem bisnis UMEA™, 38 provinsi Indonesia, ISO 9001:2015. Konsultasi gratis!"
+    "GConsultant — The Polymathic Problem Solver. Menyatukan ilmu, menata kompleksitas, mewujudkan solusi: 2.800+ perizinan & legalitas usaha, arsitektur sistem bisnis UMEA™, 38 provinsi Indonesia, ISO 9001:2015. Konsultasi gratis!"
   ),
   keywords: [
     "GConsultant",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     title: `${BRAND.name} — ${BRAND.tagline}`,
     description: clampDesc(
-      "Kompleksitas memiliki struktur. Solusi memiliki jalur. GConsultant menyatukan strategi, sistem bisnis, dan teknologi — 500+ perizinan, 38 provinsi, ISO 9001:2015."
+      "Kompleksitas memiliki struktur. Solusi memiliki jalur. GConsultant menyatukan strategi, sistem bisnis, dan teknologi — 2.800+ perizinan, 38 provinsi, ISO 9001:2015."
     ),
     images: [
       {
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} — ${BRAND.tagline}`,
     description: clampDesc(
-      "Kompleksitas memiliki struktur. Solusi memiliki jalur. 500+ perizinan & arsitektur sistem bisnis, 38 provinsi Indonesia."
+      "Kompleksitas memiliki struktur. Solusi memiliki jalur. 2.800+ perizinan & arsitektur sistem bisnis, 38 provinsi Indonesia."
     ),
     images: ["/images/og-image.jpg"],
   },
@@ -126,7 +126,7 @@ const orgJsonLd = {
   logo: `${BRAND.siteUrl}/logo.svg`,
   image: `${BRAND.siteUrl}/images/og-image.jpg`,
   description:
-    "The Polymathic Problem Solver — menyatukan strategi, sistem bisnis, dan teknologi. 500+ perizinan & legalitas usaha, arsitektur sistem UMEA™, 38 provinsi Indonesia, ISO 9001:2015.",
+    "The Polymathic Problem Solver — menyatukan strategi, sistem bisnis, dan teknologi. 2.800+ perizinan & legalitas usaha, arsitektur sistem UMEA™, 38 provinsi Indonesia, ISO 9001:2015.",
   foundingDate: "2024",
   slogan: BRAND.tagline,
   identifier: BRAND.ahu,

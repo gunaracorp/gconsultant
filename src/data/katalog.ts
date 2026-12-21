@@ -524,20 +524,6 @@ export const KATALOG: CatalogItem[] = [
       "Penyesuaian struktur modal perseroan untuk kebutuhan perluasan usaha, pencarian investor, maupun pemenuhan syarat perizinan tertentu.",
   },
   {
-    slug: "perubahan-anggaran-dasar-pt",
-    kode: "BU-PC-005",
-    nama: "Perubahan Anggaran Dasar PT",
-    catCode: "BU",
-    subCode: "BU-PC",
-    sub: "Perubahan & Restrukturisasi",
-    harga: 2000000,
-    diskon: 0.25,
-    hargaDiskon: 1500000,
-    hemat: 500000,
-    descId:
-      "Revisi menyeluruh anggaran dasar perseroan melalui RUPS dan akta notaris hingga pengesahan Kemenkumham, disesuaikan dinamika bisnis terkini.",
-  },
-  {
     slug: "perubahan-pengurus-pengawas-pt",
     kode: "BU-PC-006",
     nama: "Perubahan Pengurus & Pengawas PT",
@@ -804,20 +790,6 @@ export const KATALOG: CatalogItem[] = [
       "Perlindungan 20 tahun atas penemuan teknologi Anda: penyusunan klaim, deskripsi, dan gambar paten hingga diterbitkan di DJKI.",
   },
   {
-    slug: "pendaftaran-paten-sederhana",
-    kode: "BU-KI-007",
-    nama: "Pendaftaran Paten Sederhana",
-    catCode: "BU",
-    subCode: "BU-KI",
-    sub: "Kekayaan Intelektual (HKI)",
-    harga: 4500000,
-    diskon: 0.25,
-    hargaDiskon: 3380000,
-    hemat: 1120000,
-    descId:
-      "Perlindungan 10 tahun untuk metode atau produk baru berbasis penemuan yang lebih ringan, dengan proses penerbitan yang lebih cepat.",
-  },
-  {
     slug: "hki-hak-cipta-karya-tulis-buku",
     kode: "BU-KI-008",
     nama: "HKI Hak Cipta Karya Tulis/Buku",
@@ -860,20 +832,6 @@ export const KATALOG: CatalogItem[] = [
       "Pendaftaran hak cipta program komputer dan aplikasi digital, melindungi source code dan desain sistem sebagai aset teknologi perusahaan.",
   },
   {
-    slug: "pendaftaran-desain-industri",
-    kode: "BU-KI-011",
-    nama: "Pendaftaran Desain Industri",
-    catCode: "BU",
-    subCode: "BU-KI",
-    sub: "Kekayaan Intelektual (HKI)",
-    harga: 2250000,
-    diskon: 0.25,
-    hargaDiskon: 1690000,
-    hemat: 560000,
-    descId:
-      "Perlindungan 10 tahun atas tampilan visual produk Anda, dari bentuk furnitur hingga desain kemasan, agar tidak mudah ditiru pesaing.",
-  },
-  {
     slug: "dokumen-perlindungan-rahasia-dagang-nda",
     kode: "BU-KI-012",
     nama: "Dokumen Perlindungan Rahasia Dagang & NDA",
@@ -914,20 +872,6 @@ export const KATALOG: CatalogItem[] = [
     hemat: 380000,
     descId:
       "Pencatatan lisensi pemberian hak pakai merek kepada pihak lain sehingga kemitraan franchising atau co-branding Anda sah secara hukum.",
-  },
-  {
-    slug: "pengalihan-hak-merek",
-    kode: "BU-KI-015",
-    nama: "Pengalihan Hak Merek",
-    catCode: "BU",
-    subCode: "BU-KI",
-    sub: "Kekayaan Intelektual (HKI)",
-    harga: 1750000,
-    diskon: 0.25,
-    hargaDiskon: 1310000,
-    hemat: 440000,
-    descId:
-      "Alih kepemilikan merek akibat jual beli atau merger melalui akta pengalihan dan pencatatan resmi di DJKI Kemenkumham.",
   },
   {
     slug: "pemantauan-pengawasan-merek-12-bulan",
@@ -1124,20 +1068,6 @@ export const KATALOG: CatalogItem[] = [
     hemat: 1900000,
     descId:
       "Sertifikasi nasional Keselamatan dan Kesehatan Kerja yang diwajibkan bagi perusahaan dengan pekerja berisiko tinggi, termasuk pendampingan audit.",
-  },
-  {
-    slug: "sertifikasi-iso-37001-anti-penyuapan",
-    kode: "BU-MS-005",
-    nama: "Sertifikasi ISO 37001 (Anti Penyuapan)",
-    catCode: "BU",
-    subCode: "BU-MS",
-    sub: "Sertifikasi Sistem Manajemen",
-    harga: 9000000,
-    diskon: 0.2,
-    hargaDiskon: 7200000,
-    hemat: 1800000,
-    descId:
-      "Sistem manajemen anti suap untuk membangun integritas korporasi, kian diminta dalam tender BUMN dan mitra internasional.",
   },
   {
     slug: "sertifikasi-iso-27001-keamanan-informasi",
@@ -2946,20 +2876,6 @@ export const KATALOG: CatalogItem[] = [
       "Penambahan produk baru ke dalam sertifikat halal eksisting tanpa mengulang sertifikasi penuh, hemat waktu dan biaya.",
   },
   {
-    slug: "perubahan-data-sertifikat-halal",
-    kode: "KP-HL-005",
-    nama: "Perubahan Data Sertifikat Halal",
-    catCode: "KP",
-    subCode: "KP-HL",
-    sub: "Sertifikasi Halal",
-    harga: 950000,
-    diskon: 0.3,
-    hargaDiskon: 660000,
-    hemat: 290000,
-    descId:
-      "Perubahan data sertifikat halal seperti nama usaha, alamat, atau data produk yang tercatat agar dokumen selalu sesuai kondisi terkini.",
-  },
-  {
     slug: "pendampingan-inspeksi-auditor-halal-lph",
     kode: "KP-HL-006",
     nama: "Pendampingan Inspeksi Auditor Halal (LPH)",
@@ -3420,20 +3336,6 @@ export const KATALOG: CatalogItem[] = [
     hemat: 750000,
     descId:
       "Sertifikat mutu keamanan pangan yang menjadi bukti komitmen mutu Anda kepada konsumen dan mitra distribusi.",
-  },
-  {
-    slug: "sertifikasi-haccp",
-    kode: "KP-FA-009",
-    nama: "Sertifikasi HACCP",
-    catCode: "KP",
-    subCode: "KP-FA",
-    sub: "Pangan, Minuman & Higiene",
-    harga: 12500000,
-    diskon: 0.2,
-    hargaDiskon: 10000000,
-    hemat: 2500000,
-    descId:
-      "Sistem pencegahan bahaya pangan berstandar internasional untuk pabrik dan katering besar, dari analisis bahaya hingga audit sertifikasi.",
   },
   {
     slug: "iso-22000-manajemen-keamanan-pangan",

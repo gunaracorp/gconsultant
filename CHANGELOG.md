@@ -2,6 +2,19 @@
 
 Semua perubahan penting dicatat di sini (format: Keep a Changelog, SemVer).
 
+## [4.0.0] — 2026-12-21 — Katalog 2.337 Layanan: 2.335 Halaman Baru (1 Produk 1 Halaman)
+
+### Added
+- **Katalog 2.337 Layanan (v4.0.0)** — instalasi penuh katalog resmi dari dokumen `GConsultant-IMPORT-WEB-2337.csv` + `GConsultant-KONTEN-HALAMAN-513.csv` (+ GATE-OPERASIONAL & Master KBLI sebagai rujukan): **511 layanan inti + 1.824 varian wilayah per provinsi = 2.335 halaman detail baru**, satu produk satu halaman, total situs kini **2.880 layanan aktif** (52 unggulan + 493 katalog + 2.335 katalog 2026).
+- **Data ter-generate** (`scripts/build-katalog-2026.py`): `src/data/katalog-2026.ts` (inti + konten per halaman dari dokumen KONTEN-HALAMAN: SEO title, meta, ringkasan, tujuan, ruang lingkup, output, dokumen awal, biaya di luar jasa, estimasi waktu, disclaimer), `katalog-2026-wilayah.ts` (1824 varian, konten join induk + penyesuaian provinsi), `katalog-2026-meta.ts` (taksonomi 25 grup G26 → 4 kategori induk BU/KP/LH/SK, konten keluarga bilingual ID/EN + FAQ 5 butir per grup), `katalog-2026-lite.ts` (indeks pencarian klien 2.837 entri).
+- **Renderer halaman baru** `src/components/catalog-2026-detail.tsx`: kartu harga (normal/diskon/hemat), ringkasan & tujuan, ruang lingkup bernomor, output, dokumen awal, estimasi waktu, biaya di luar jasa (kotak amber), disclaimer, FAQ accordion, tautan silang provinsi (inti → varian wilayah; wilayah → saudara provinsi), related se-grup G26, CTA WhatsApp berkode.
+- **Routing & SEO**: `/layanan/[slug]` menangani tier baru (metadata dari dokumen; JSON-LD Service+Offer, Breadcrumb, FAQPage, HowTo); sitemap +2.335 URL → **4.008 URL**; badge README diperbarui; pencarian `/layanan` kini mencakup Katalog 2026 (filter kategori & chip sub G26).
+
+### Changed
+- **Pembersihan bentrok slug (10)**: 7 item katalog lama dengan slug identik & produk sama dihapus dari `katalog.ts` (URL-nya kini dilayani halaman Katalog 2026 — `pendaftaran-desain-industri`, `pendaftaran-paten-sederhana`, `pengalihan-hak-merek`, `perubahan-anggaran-dasar-pt`, `perubahan-data-sertifikat-halal`, `sertifikasi-haccp`, `sertifikasi-iso-37001-anti-penyuapan`); PP-0002 "Pendirian PT PMDN" memakai slug `pendirian-pt-pmdn` (slug dokumen dipakai halaman unggulan PT); PP-0003 (PT PMA) & PP-0005 (CV) inti tidak diduplikasi — produk sama sudah tersedia di halaman unggulan premium (varian wilayahnya tetap dibuat).
+- **Copy jumlah layanan**: "500+"/"500 layanan" → "2.800+"/"2.880 layanan" di i18n (ID/EN), layout metadata, hero stat counter (500+ → 2.800+), dan halaman /layanan.
+- Versi 3.12.1 → 4.0.0 (version.ts, package.json, CHANGELOG, worklog; /api/status otomatis).
+
 ## [3.12.1] — 2026-11-20 — IATA GoLite Paket Lengkap: Rp12 Jt (Katalog Rp25 Jt) + Label Promo Diseragamkan
 
 ### Changed
